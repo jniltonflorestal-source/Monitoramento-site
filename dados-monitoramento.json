@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T12:11:58.169Z",
+  "atualizado_em": "2026-12-05T20:39:39.279Z",
   "resumo": {
     "alertas_cemaden_to": 0,
     "alertas_cemaden_to_nivel_maximo": "Sem alerta vigente",
     "estacoes_fluviometricas_ana": null,
-    "focos_calor_24h": 20,
+    "focos_calor_24h": 23,
     "area_queimada_ano_ha": 1716639.37,
-    "chuva_24h_mm": 40.8,
-    "estacoes_operando": 34,
+    "chuva_24h_mm": 60.4,
+    "estacoes_operando": 33,
     "avisos_inmet_to_hoje": 1,
     "avisos_inmet_to_futuro": 1,
     "avisos_inmet_to_severidade_maxima": "Perigo Potencial",
@@ -298,7 +298,7 @@
     {
       "icon": "cloud-rain",
       "label": "Chuvas",
-      "description": "40,8 mm acumulados nas últimas 24h",
+      "description": "60,4 mm acumulados nas últimas 24h",
       "value": "Monitoramento"
     },
     {
@@ -310,13 +310,13 @@
     {
       "icon": "flame",
       "label": "Focos de calor",
-      "description": "20 focos registrados no arquivo diário do INPE",
+      "description": "23 focos registrados no arquivo diário do INPE",
       "value": "Ativo"
     },
     {
       "icon": "radio-tower",
       "label": "Rede operacional",
-      "description": "34 estacoes ou pontos em acompanhamento",
+      "description": "33 estacoes ou pontos em acompanhamento",
       "value": "24h"
     }
   ],
@@ -1773,11 +1773,11 @@
   },
   "focos_calor": {
     "status": "ok",
-    "quantidade24h": 20,
-    "quantidadeMapa": 20,
+    "quantidade24h": 23,
+    "quantidadeMapa": 23,
     "periodo": "Arquivo diario INPE",
     "fonte": "INPE Queimadas",
-    "atualizadoEm": "2026-12-05T12:11:45.898Z",
+    "atualizadoEm": "2026-12-05T20:39:20.827Z",
     "referenciaArquivo": "20261205",
     "csv_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261205.csv",
     "observacao": "Dados filtrados para o Tocantins a partir do arquivo diario Brasil do INPE Queimadas.",
@@ -1940,6 +1940,30 @@
         "municipio": "DIVINÓPOLIS DO TOCANTINS",
         "satelite": "NOAA-21",
         "data_hora_gmt": "2026-12-05 04:57:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.06498,
+        "longitude": -48.18748,
+        "municipio": "PEDRO AFONSO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-05 15:54:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.06568,
+        "longitude": -48.18901,
+        "municipio": "PEDRO AFONSO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-05 15:54:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.06496,
+        "longitude": -48.18335,
+        "municipio": "PEDRO AFONSO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-05 15:54:00",
         "bioma": "Cerrado"
       }
     ],
@@ -2303,6 +2327,60 @@
           "data_hora_gmt": "2026-12-05 04:57:00",
           "bioma": "Cerrado"
         }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.18748,
+            -9.06498
+          ]
+        },
+        "properties": {
+          "latitude": -9.06498,
+          "longitude": -48.18748,
+          "municipio": "PEDRO AFONSO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-05 15:54:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.18901,
+            -9.06568
+          ]
+        },
+        "properties": {
+          "latitude": -9.06568,
+          "longitude": -48.18901,
+          "municipio": "PEDRO AFONSO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-05 15:54:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.18335,
+            -9.06496
+          ]
+        },
+        "properties": {
+          "latitude": -9.06496,
+          "longitude": -48.18335,
+          "municipio": "PEDRO AFONSO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-05 15:54:00",
+          "bioma": "Cerrado"
+        }
       }
     ]
   },
@@ -2364,7 +2442,7 @@
     "mes_final": 10,
     "periodo": "Janeiro a outubro de 2026",
     "area_queimada_ha": 1716639.37,
-    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/0e8fd4371961a4a7ab02933c13355a54-d5e6207b85b60017b8bc86f943017c03/tiles/{z}/{x}/{y}",
+    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/0e8fd4371961a4a7ab02933c13355a54-253f3b29401a49895a3ab6510e321336/tiles/{z}/{x}/{y}",
     "raster_status": "ok",
     "unidade": "ha",
     "natureza": "Cicatrizes de área queimada mapeadas pelo Monitor do Fogo."
@@ -2373,26 +2451,26 @@
     "status": "ok",
     "periodo": "ultimas 24h",
     "fonte": "CEMADEN",
-    "atualizadoEm": "2026-12-05T12:11:56.142Z",
-    "maiorAcumulado": 40.8,
-    "estacaoMaiorAcumulado": "G2-172120803A",
+    "atualizadoEm": "2026-12-05T20:39:34.842Z",
+    "maiorAcumulado": 60.4,
+    "estacaoMaiorAcumulado": "G2-172120801A",
     "municipioMaiorAcumulado": "TOCANTINÓPOLIS",
-    "estacoesCadastradas": 229,
-    "estacoesConsultadas": 54,
-    "estacoesComLeitura": 34,
-    "acima10": 6,
-    "acima30": 2,
-    "acima50": 0,
+    "estacoesCadastradas": 228,
+    "estacoesConsultadas": 53,
+    "estacoesComLeitura": 33,
+    "acima10": 13,
+    "acima30": 5,
+    "acima50": 1,
     "fontes": {
       "CEMADEN": {
         "source": "CEMADEN",
         "status": "ready",
         "label": "Operando",
         "observacao": "Fonte operacional principal para chuva observada 24h.",
-        "estacoesCadastradas": 34,
-        "estacoesConsultadas": 34,
-        "estacoesComLeitura": 34,
-        "atualizadoEm": "2026-12-05 12:10:46 UTC",
+        "estacoesCadastradas": 33,
+        "estacoesConsultadas": 33,
+        "estacoesComLeitura": 33,
+        "atualizadoEm": "2026-12-05 20:38:42 UTC",
         "estacoes": [
           {
             "id": "CEMADEN-170730601A",
@@ -2403,7 +2481,7 @@
             "latitude": -11.34296,
             "longitude": -49.26664,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2417,7 +2495,7 @@
             "latitude": -5.36527,
             "longitude": -48.539,
             "chuva24h": 6.6,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2431,7 +2509,7 @@
             "latitude": -12.035,
             "longitude": -48.539,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2445,7 +2523,7 @@
             "latitude": -5.3956,
             "longitude": -47.8114,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2459,7 +2537,7 @@
             "latitude": -5.25903,
             "longitude": -48.20147,
             "chuva24h": 13.8,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2472,9 +2550,9 @@
             "fonte": "CEMADEN",
             "latitude": -7.18755,
             "longitude": -48.23527,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 0.2,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2486,9 +2564,9 @@
             "fonte": "CEMADEN",
             "latitude": -7.15587,
             "longitude": -48.1888,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 0.79,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2500,8 +2578,8 @@
             "fonte": "CEMADEN",
             "latitude": -7.19408,
             "longitude": -48.19586,
-            "chuva24h": 0.59,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 0.99,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2515,21 +2593,7 @@
             "latitude": -7.22806,
             "longitude": -48.24461,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170220801A",
-            "codigo": "170220801A",
-            "nome": "Nova Araguantins",
-            "municipio": "ARAGUATINS",
-            "fonte": "CEMADEN",
-            "latitude": -5.65762,
-            "longitude": -48.11147,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2543,7 +2607,7 @@
             "latitude": -11.8055,
             "longitude": -49.5275,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2556,8 +2620,8 @@
             "fonte": "CEMADEN",
             "latitude": -7.71295,
             "longitude": -47.3093,
-            "chuva24h": 10.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 23.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2570,8 +2634,8 @@
             "fonte": "CEMADEN",
             "latitude": -6.41126,
             "longitude": -48.53374,
-            "chuva24h": 3.36,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 3.16,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2584,9 +2648,9 @@
             "fonte": "CEMADEN",
             "latitude": -10.71611,
             "longitude": -48.39972,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 14,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2598,9 +2662,9 @@
             "fonte": "CEMADEN",
             "latitude": -6.36614,
             "longitude": -48.07425,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "fraca",
+            "chuva24h": 10.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2612,8 +2676,8 @@
             "fonte": "CEMADEN",
             "latitude": -6.38166,
             "longitude": -48.06247,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 7.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2626,9 +2690,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.464,
             "longitude": -47.8968,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 14.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2640,9 +2704,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.47538,
             "longitude": -47.8894,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "fraca",
+            "chuva24h": 15.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2654,9 +2718,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.43003,
             "longitude": -47.85794,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 0.8,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2669,7 +2733,7 @@
             "latitude": -5.31875,
             "longitude": -48.03931,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2683,7 +2747,7 @@
             "latitude": -5.32428,
             "longitude": -48.03409,
             "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2696,9 +2760,9 @@
             "fonte": "CEMADEN",
             "latitude": -9.27346,
             "longitude": -49.95341,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 0.2,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2710,9 +2774,9 @@
             "fonte": "CEMADEN",
             "latitude": -9.28222,
             "longitude": -49.95326,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 1.2,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2724,8 +2788,8 @@
             "fonte": "CEMADEN",
             "latitude": -5.7713,
             "longitude": -47.48039,
-            "chuva24h": 5.6,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 5.8,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2738,8 +2802,8 @@
             "fonte": "CEMADEN",
             "latitude": -5.77459,
             "longitude": -47.47793,
-            "chuva24h": 10.2,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 11.2,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2752,9 +2816,9 @@
             "fonte": "CEMADEN",
             "latitude": -10.79377,
             "longitude": -49.62398,
-            "chuva24h": 4,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "fraca",
+            "chuva24h": 38.8,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "forte",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2766,9 +2830,9 @@
             "fonte": "CEMADEN",
             "latitude": -10.78287,
             "longitude": -49.61681,
-            "chuva24h": 9.4,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "fraca",
+            "chuva24h": 34.8,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "forte",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2780,8 +2844,8 @@
             "fonte": "CEMADEN",
             "latitude": -12.61455,
             "longitude": -47.88209,
-            "chuva24h": 4.4,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 7.2,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2794,9 +2858,9 @@
             "fonte": "CEMADEN",
             "latitude": -12.62006,
             "longitude": -47.86848,
-            "chuva24h": 4.4,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "fraca",
+            "chuva24h": 15,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2808,8 +2872,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.44846,
             "longitude": -49.16758,
-            "chuva24h": 4.6,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 1.6,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2822,8 +2886,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.44163,
             "longitude": -49.181,
-            "chuva24h": 4.6,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 1.6,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2836,8 +2900,8 @@
             "fonte": "CEMADEN",
             "latitude": -6.32722,
             "longitude": -47.42812,
-            "chuva24h": 37.6,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 46,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "forte",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2850,9 +2914,9 @@
             "fonte": "CEMADEN",
             "latitude": -6.33796,
             "longitude": -47.4185,
-            "chuva24h": 28.4,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
-            "status": "moderada",
+            "chuva24h": 60.4,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
+            "status": "intensa",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2864,8 +2928,8 @@
             "fonte": "CEMADEN",
             "latitude": -6.31512,
             "longitude": -47.42296,
-            "chuva24h": 40.8,
-            "atualizadoEm": "2026-12-05 12:10:46 UTC",
+            "chuva24h": 44.6,
+            "atualizadoEm": "2026-12-05 20:38:42 UTC",
             "status": "forte",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -3199,7 +3263,7 @@
         "estacoesConsultadas": 0,
         "estacoesComLeitura": 0,
         "atualizadoEm": null,
-        "ultimaTentativa": "2026-12-05T12:11:56.142Z",
+        "ultimaTentativa": "2026-12-05T20:39:34.841Z",
         "estacoes": [],
         "todasEstacoes": [
           {
@@ -5846,40 +5910,40 @@
   "qualidade_fontes": {
     "focos_calor_inpe": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-05T12:11:44.333Z",
-      "ultimoSucesso": "2026-12-05T12:11:45.898Z"
+      "ultimaTentativa": "2026-12-05T20:39:17.929Z",
+      "ultimoSucesso": "2026-12-05T20:39:20.827Z"
     },
     "alertas_cemaden": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-05T12:11:45.898Z",
-      "ultimoSucesso": "2026-12-05T12:11:46.738Z"
+      "ultimaTentativa": "2026-12-05T20:39:20.827Z",
+      "ultimoSucesso": "2026-12-05T20:39:22.920Z"
     },
     "avisos_inmet": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-05T12:11:46.738Z",
-      "ultimoSucesso": "2026-12-05T12:11:48.577Z"
+      "ultimaTentativa": "2026-12-05T20:39:22.920Z",
+      "ultimoSucesso": "2026-12-05T20:39:25.459Z"
     },
     "chuva_observada": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-05T12:11:48.577Z",
-      "ultimoSucesso": "2026-12-05T12:11:56.142Z"
+      "ultimaTentativa": "2026-12-05T20:39:25.459Z",
+      "ultimoSucesso": "2026-12-05T20:39:34.842Z"
     },
     "seca_iis3": {
       "status": "erro",
-      "ultimaTentativa": "2026-12-05T12:11:58Z",
+      "ultimaTentativa": "2026-12-05T20:39:39Z",
       "ultimoSucesso": "2026-11-05T15:35:15Z",
       "erro": "Planilha IIS do período publicado não encontrada"
     },
     "s2id": {
       "status": "erro",
-      "ultimaTentativa": "2026-12-05T12:11:56.142Z",
+      "ultimaTentativa": "2026-12-05T20:39:34.842Z",
       "ultimoSucesso": "2026-10-14T12:36:33.785Z",
       "erro": "Portal S2ID indisponível (HTTP 403)"
     },
     "area_queimada_mapbiomas": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-05T12:11:56.935Z",
-      "ultimoSucesso": "2026-12-05T12:11:58.169Z"
+      "ultimaTentativa": "2026-12-05T20:39:38.263Z",
+      "ultimoSucesso": "2026-12-05T20:39:39.279Z"
     }
   }
 }
