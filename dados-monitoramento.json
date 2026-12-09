@@ -1,119 +1,48 @@
 {
-  "atualizado_em": "2026-12-09T01:55:41.299Z",
+  "atualizado_em": "2026-12-09T15:01:42Z",
   "resumo": {
     "alertas_cemaden_to": 0,
     "alertas_cemaden_to_nivel_maximo": "Sem alerta vigente",
     "estacoes_fluviometricas_ana": null,
-    "focos_calor_24h": 0,
+    "focos_calor_24h": 33,
     "area_queimada_ano_ha": 1716639.37,
-    "chuva_24h_mm": 45.45,
-    "estacoes_operando": 33,
+    "chuva_24h_mm": 32.8,
+    "estacoes_operando": 34,
     "avisos_inmet_to_hoje": 1,
-    "avisos_inmet_to_futuro": 0,
-    "avisos_inmet_to_severidade_maxima": "Perigo Potencial",
+    "avisos_inmet_to_futuro": 1,
+    "avisos_inmet_to_severidade_maxima": "Grande Perigo",
     "avisos_inmet_detalhes": [
       {
-        "title": "Vigente hoje: Chuvas Intensas",
-        "detail": "Perigo Potencial | 2026-12-08 08:55 até 2026-12-08 23:59",
-        "location": "Abreulândia, Aguiarnópolis, Ananás, Angico, Aparecida do Rio Negro, Aragominas e mais 88 municipio(s).",
+        "title": "Vigente hoje: Onda de Calor",
+        "detail": "Grande Perigo | 2026-12-09 10:55 até 2026-12-14 23:59",
+        "location": "Aurora do Tocantins, Dianópolis, Lavandeira, Mateiros, Novo Jardim, Ponte Alta do Bom Jesus e mais 1 municipio(s).",
         "municipalityCodes": [
-          "1700251",
-          "1700301",
-          "1701002",
-          "1701051",
-          "1701101",
-          "1701309",
-          "1701903",
-          "1702109",
-          "1702158",
-          "1702208",
-          "1702307",
-          "1702554",
-          "1702901",
-          "1703008",
-          "1703057",
-          "1703073",
-          "1703107",
-          "1703206",
-          "1703305",
-          "1703602",
-          "1703800",
-          "1703826",
-          "1703842",
-          "1703883",
-          "1703891",
-          "1703909",
-          "1704105",
-          "1704600",
-          "1705508",
-          "1716703",
-          "1706001",
-          "1706506",
-          "1707108",
-          "1707207",
-          "1707405",
-          "1707702",
-          "1708254",
-          "1708304",
-          "1709005",
-          "1709302",
-          "1710508",
-          "1710706",
-          "1710904",
-          "1711100",
-          "1711803",
-          "1711951",
-          "1712009",
-          "1712405",
-          "1712454",
-          "1712504",
+          "1702703",
+          "1707009",
+          "1712157",
           "1712702",
-          "1712801",
-          "1713205",
-          "1713304",
-          "1713601",
-          "1713700",
-          "1713957",
-          "1714302",
-          "1714880",
-          "1715002",
-          "1715101",
-          "1721000",
-          "1715705",
-          "1713809",
-          "1716109",
-          "1716307",
-          "1716505",
-          "1716653",
-          "1717206",
-          "1717503",
-          "1717909",
-          "1718204",
-          "1718303",
-          "1718402",
-          "1718451",
-          "1718501",
-          "1718550",
-          "1718709",
-          "1718758",
-          "1718808",
-          "1718865",
-          "1718881",
-          "1719004",
-          "1720002",
-          "1720101",
-          "1720150",
-          "1720200",
-          "1720804",
-          "1721109",
-          "1721208",
-          "1721257",
-          "1721307",
-          "1722081",
-          "1722107"
+          "1715259",
+          "1717800",
+          "1720903"
         ],
         "municipalityCoverageComplete": true,
-        "sourceId": 28841
+        "sourceId": 28863
+      },
+      {
+        "title": "Previsto: Onda de Calor",
+        "detail": "Grande Perigo | 2026-12-09 10:55 até 2026-12-14 23:59",
+        "location": "Aurora do Tocantins, Dianópolis, Lavandeira, Mateiros, Novo Jardim, Ponte Alta do Bom Jesus e mais 1 municipio(s).",
+        "municipalityCodes": [
+          "1702703",
+          "1707009",
+          "1712157",
+          "1712702",
+          "1715259",
+          "1717800",
+          "1720903"
+        ],
+        "municipalityCoverageComplete": true,
+        "sourceId": 28863
       }
     ],
     "municipios_s2id_vigentes": 2,
@@ -124,7 +53,7 @@
     {
       "icon": "cloud-rain",
       "label": "Chuvas",
-      "description": "45,45 mm acumulados nas últimas 24h",
+      "description": "32,8 mm acumulados nas últimas 24h",
       "value": "Monitoramento"
     },
     {
@@ -136,13 +65,13 @@
     {
       "icon": "flame",
       "label": "Focos de calor",
-      "description": "0 focos registrados no arquivo diário do INPE",
-      "value": "Sem foco"
+      "description": "33 focos registrados no arquivo diário do INPE",
+      "value": "Ativo"
     },
     {
       "icon": "radio-tower",
       "label": "Rede operacional",
-      "description": "33 estacoes ou pontos em acompanhamento",
+      "description": "34 estacoes ou pontos em acompanhamento",
       "value": "24h"
     }
   ],
@@ -170,38 +99,28 @@
   "seca": {
     "produto": "IIS3",
     "fonte": "CEMADEN/MCTI · IIS-3 municipal",
-    "fonte_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-setembro-2026",
-    "arquivo_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-setembro-2026/IIS_Brasil_2026_09.xlsx",
-    "atualizado_em": "2026-11-05T15:35:15Z",
-    "referencia": "2026-09-01T00:00:00Z",
-    "referencia_anterior": "2026-08-01T00:00:00Z",
+    "fonte_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-novembro-2026",
+    "arquivo_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-novembro-2026/IIS_Brasil_2026_11.xlsx",
+    "atualizado_em": "2026-12-09T15:01:42Z",
+    "referencia": "2026-11-01T00:00:00Z",
+    "referencia_anterior": "2026-10-01T00:00:00Z",
     "situacao_geral": "Moderada",
     "tendencia": "Melhora",
     "cobertura_completa": true,
     "metodo": "Categorias oficiais do IIS-3 publicadas no boletim mensal; não é alerta ou declaração de emergência.",
     "resumo": {
       "total_municipios": 139,
-      "com_seca": 88,
-      "sem_seca": 51,
-      "moderada_ou_superior": 12,
+      "com_seca": 71,
+      "sem_seca": 68,
+      "moderada_ou_superior": 2,
       "severa_ou_extrema": 0,
       "municipios_criticos": [
-        "Dianópolis",
-        "Lagoa do Tocantins",
-        "Lizarda",
-        "Mateiros",
-        "Novo Acordo",
-        "Novo Jardim",
-        "Ponte Alta do Bom Jesus",
-        "Ponte Alta do Tocantins",
-        "Rio da Conceição",
-        "Santa Tereza do Tocantins",
-        "São Félix do Tocantins",
-        "Taguatinga"
+        "Marianópolis do Tocantins",
+        "Pium"
       ],
-      "melhoraram": 74,
-      "agravaram": 1,
-      "estaveis": 64,
+      "melhoraram": 27,
+      "agravaram": 13,
+      "estaveis": 99,
       "comparados": 139
     },
     "municipios": [
@@ -212,8 +131,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1700301",
@@ -222,18 +141,18 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1700350",
         "nome": "Aliança do Tocantins",
         "nome_fonte": "ALIANÇA DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1700400",
@@ -242,17 +161,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1700707",
         "nome": "Alvorada",
         "nome_fonte": "ALVORADA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -262,7 +181,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -272,7 +191,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -282,7 +201,7 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -292,18 +211,18 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1701903",
         "nome": "Araguacema",
         "nome_fonte": "ARAGUACEMA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702000",
@@ -312,8 +231,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702109",
@@ -322,7 +241,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -332,8 +251,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702208",
@@ -342,7 +261,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -352,8 +271,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702406",
@@ -362,8 +281,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702554",
@@ -372,7 +291,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -382,17 +301,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1702901",
         "nome": "Axixá do Tocantins",
         "nome_fonte": "AXIXÁ DO TOCANTINS",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -402,18 +321,18 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1703057",
         "nome": "Bandeirantes do Tocantins",
         "nome_fonte": "BANDEIRANTES DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1703073",
@@ -422,18 +341,18 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1703107",
         "nome": "Barrolândia",
         "nome_fonte": "BARROLÂNDIA",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1703206",
@@ -442,7 +361,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -452,17 +371,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1703602",
         "nome": "Brasilândia do Tocantins",
         "nome_fonte": "BRASILÂNDIA DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -472,8 +391,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1703800",
@@ -482,7 +401,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -492,8 +411,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1703842",
@@ -502,17 +421,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1703867",
         "nome": "Cariri do Tocantins",
         "nome_fonte": "CARIRI DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -522,18 +441,18 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1703891",
         "nome": "Carrasco Bonito",
         "nome_fonte": "CARRASCO BONITO",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Agravamento"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1703909",
@@ -542,8 +461,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1704105",
@@ -552,18 +471,18 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1704600",
         "nome": "Chapada de Areia",
         "nome_fonte": "CHAPADA DE AREIA",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1705102",
@@ -572,18 +491,18 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1705508",
         "nome": "Colinas do Tocantins",
         "nome_fonte": "COLINAS DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1705557",
@@ -592,8 +511,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1705607",
@@ -602,37 +521,37 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1706001",
         "nome": "Couto Magalhães",
         "nome_fonte": "COUTO MAGALHÃES",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1706100",
         "nome": "Cristalândia",
         "nome_fonte": "CRISTALÂNDIA",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1706258",
         "nome": "Crixás do Tocantins",
         "nome_fonte": "CRIXÁS DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -642,17 +561,17 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1707009",
         "nome": "Dianópolis",
         "nome_fonte": "DIANÓPOLIS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -662,8 +581,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1707207",
@@ -672,8 +591,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1707306",
@@ -682,7 +601,7 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -692,27 +611,27 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1707553",
         "nome": "Fátima",
         "nome_fonte": "FÁTIMA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1707652",
         "nome": "Figueirópolis",
         "nome_fonte": "FIGUEIRÓPOLIS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -722,8 +641,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1708205",
@@ -732,8 +651,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1708254",
@@ -742,8 +661,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1708304",
@@ -752,17 +671,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1709005",
         "nome": "Goiatins",
         "nome_fonte": "GOIATINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -772,18 +691,18 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1709500",
         "nome": "Gurupi",
         "nome_fonte": "GURUPI",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1709807",
@@ -792,37 +711,37 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1710508",
         "nome": "Itacajá",
         "nome_fonte": "ITACAJÁ",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1710706",
         "nome": "Itaguatins",
         "nome_fonte": "ITAGUATINS",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1710904",
         "nome": "Itapiratins",
         "nome_fonte": "ITAPIRATINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -832,28 +751,28 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1711506",
         "nome": "Jaú do Tocantins",
         "nome_fonte": "JAÚ DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1711803",
         "nome": "Juarina",
         "nome_fonte": "JUARINA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1711902",
@@ -862,17 +781,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1711951",
         "nome": "Lagoa do Tocantins",
         "nome_fonte": "LAGOA DO TOCANTINS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -882,8 +801,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1712157",
@@ -892,17 +811,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1712405",
         "nome": "Lizarda",
         "nome_fonte": "LIZARDA",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -912,27 +831,27 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1712504",
         "nome": "Marianópolis do Tocantins",
         "nome_fonte": "MARIANÓPOLIS DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 4,
+        "classe": "Moderada",
+        "classe_oficial": "Seca Moderada",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1712702",
         "nome": "Mateiros",
         "nome_fonte": "MATEIROS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -942,8 +861,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1713205",
@@ -952,8 +871,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1713304",
@@ -962,8 +881,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1713601",
@@ -972,18 +891,18 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1713700",
         "nome": "Monte Santo do Tocantins",
         "nome_fonte": "MONTE SANTO DO TOCANTINS",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1713809",
@@ -992,8 +911,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1713957",
@@ -1002,8 +921,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1714203",
@@ -1012,8 +931,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1714302",
@@ -1022,37 +941,37 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1714880",
         "nome": "Nova Olinda",
         "nome_fonte": "NOVA OLINDA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1715002",
         "nome": "Nova Rosalândia",
         "nome_fonte": "NOVA ROSALÂNDIA",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1715101",
         "nome": "Novo Acordo",
         "nome_fonte": "NOVO ACORDO",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1062,67 +981,67 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1715259",
         "nome": "Novo Jardim",
         "nome_fonte": "NOVO JARDIM",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1715507",
         "nome": "Oliveira de Fátima",
         "nome_fonte": "OLIVEIRA DE FÁTIMA",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1715705",
         "nome": "Palmeirante",
         "nome_fonte": "PALMEIRANTE",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1715754",
         "nome": "Palmeirópolis",
         "nome_fonte": "PALMEIRÓPOLIS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1716109",
         "nome": "Paraíso do Tocantins",
         "nome_fonte": "PARAÍSO DO TOCANTINS",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1716208",
         "nome": "Paranã",
         "nome_fonte": "PARANÃ",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -1132,8 +1051,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1716505",
@@ -1142,8 +1061,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1716604",
@@ -1152,8 +1071,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1716653",
@@ -1162,8 +1081,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1716703",
@@ -1172,17 +1091,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1717008",
         "nome": "Pindorama do Tocantins",
         "nome_fonte": "PINDORAMA DO TOCANTINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -1192,37 +1111,37 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1717503",
         "nome": "Pium",
         "nome_fonte": "PIUM",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 4,
+        "classe": "Moderada",
+        "classe_oficial": "Seca Moderada",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1717800",
         "nome": "Ponte Alta do Bom Jesus",
         "nome_fonte": "PONTE ALTA DO BOM JESUS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1717909",
         "nome": "Ponte Alta do Tocantins",
         "nome_fonte": "PONTE ALTA DO TOCANTINS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1232,8 +1151,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718204",
@@ -1242,8 +1161,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718303",
@@ -1252,38 +1171,38 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718402",
         "nome": "Presidente Kennedy",
         "nome_fonte": "PRESIDENTE KENNEDY",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1718451",
         "nome": "Pugmil",
         "nome_fonte": "PUGMIL",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718501",
         "nome": "Recursolândia",
         "nome_fonte": "RECURSOLÂNDIA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1718550",
@@ -1292,17 +1211,17 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718659",
         "nome": "Rio da Conceição",
         "nome_fonte": "RIO DA CONCEIÇÃO",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1312,8 +1231,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718758",
@@ -1322,8 +1241,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718808",
@@ -1332,17 +1251,17 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718840",
         "nome": "Sandolândia",
         "nome_fonte": "SANDOLÂNDIA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1352,7 +1271,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -1362,8 +1281,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1718899",
@@ -1372,8 +1291,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Agravamento"
       },
       {
         "codigoIbge": "1718907",
@@ -1382,17 +1301,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1719004",
         "nome": "Santa Tereza do Tocantins",
         "nome_fonte": "SANTA TEREZA DO TOCANTINS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1402,7 +1321,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1412,17 +1331,17 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1720150",
         "nome": "São Félix do Tocantins",
         "nome_fonte": "SÃO FÉLIX DO TOCANTINS",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1432,7 +1351,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Melhora"
       },
       {
@@ -1442,8 +1361,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720309",
@@ -1452,8 +1371,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720499",
@@ -1462,8 +1381,8 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720655",
@@ -1472,17 +1391,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720804",
         "nome": "Sítio Novo do Tocantins",
         "nome_fonte": "SÍTIO NOVO DO TOCANTINS",
-        "nivel": 6,
-        "classe": "Sem seca",
-        "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1492,17 +1411,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720903",
         "nome": "Taguatinga",
         "nome_fonte": "TAGUATINGA",
-        "nivel": 4,
-        "classe": "Moderada",
-        "classe_oficial": "Seca Moderada",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 5,
+        "classe": "Fraca",
+        "classe_oficial": "Seca Fraca",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1512,17 +1431,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1720978",
         "nome": "Talismã",
         "nome_fonte": "TALISMÃ",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1532,17 +1451,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1721109",
         "nome": "Tocantínia",
         "nome_fonte": "TOCANTÍNIA",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1552,8 +1471,8 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Estabilidade"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Melhora"
       },
       {
         "codigoIbge": "1721257",
@@ -1562,17 +1481,17 @@
         "nivel": 5,
         "classe": "Fraca",
         "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       },
       {
         "codigoIbge": "1721307",
         "nome": "Tupiratins",
         "nome_fonte": "TUPIRATINS",
-        "nivel": 5,
-        "classe": "Fraca",
-        "classe_oficial": "Seca Fraca",
-        "referencia": "2026-09-01T00:00:00Z",
+        "nivel": 6,
+        "classe": "Sem seca",
+        "classe_oficial": "Normal",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1582,7 +1501,7 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
+        "referencia": "2026-11-01T00:00:00Z",
         "tendencia": "Estabilidade"
       },
       {
@@ -1592,27 +1511,886 @@
         "nivel": 6,
         "classe": "Sem seca",
         "classe_oficial": "Normal",
-        "referencia": "2026-09-01T00:00:00Z",
-        "tendencia": "Melhora"
+        "referencia": "2026-11-01T00:00:00Z",
+        "tendencia": "Estabilidade"
       }
     ]
   },
   "focos_calor": {
     "status": "ok",
-    "quantidade24h": 0,
-    "quantidadeMapa": 0,
+    "quantidade24h": 33,
+    "quantidadeMapa": 33,
     "periodo": "Arquivo diario INPE",
     "fonte": "INPE Queimadas",
-    "atualizadoEm": "2026-12-09T01:55:26.370Z",
+    "atualizadoEm": "2026-12-09T15:01:13.469Z",
     "referenciaArquivo": "20261209",
     "csv_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261209.csv",
     "observacao": "Dados filtrados para o Tocantins a partir do arquivo diario Brasil do INPE Queimadas.",
-    "pontos_24h": [],
-    "features": []
+    "pontos_24h": [
+      {
+        "latitude": -8.27623,
+        "longitude": -47.83356,
+        "municipio": "GOIATINS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.89228,
+        "longitude": -46.31006,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58677,
+        "longitude": -46.73243,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63653,
+        "longitude": -47.47914,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58531,
+        "longitude": -46.7398,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.89767,
+        "longitude": -46.31093,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63685,
+        "longitude": -47.47766,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -8.27521,
+        "longitude": -47.83891,
+        "municipio": "GOIATINS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58604,
+        "longitude": -46.73613,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.59085,
+        "longitude": -46.74081,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.88763,
+        "longitude": -46.30545,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.89841,
+        "longitude": -46.30711,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -8.31235,
+        "longitude": -48.02688,
+        "municipio": "ITAPIRATINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -8.27769,
+        "longitude": -47.83624,
+        "municipio": "GOIATINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -8.70763,
+        "longitude": -48.2783,
+        "municipio": "GUARAÍ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -6.87395,
+        "longitude": -48.70163,
+        "municipio": "ARAGOMINAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Amazônia"
+      },
+      {
+        "latitude": -6.8806,
+        "longitude": -48.68119,
+        "municipio": "ARAGOMINAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Amazônia"
+      },
+      {
+        "latitude": -9.23416,
+        "longitude": -48.51582,
+        "municipio": "RIO DOS BOIS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -6.8745,
+        "longitude": -48.69814,
+        "municipio": "ARAGOMINAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Amazônia"
+      },
+      {
+        "latitude": -8.28101,
+        "longitude": -47.83677,
+        "municipio": "GOIATINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.89317,
+        "longitude": -46.30939,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.80842,
+        "longitude": -46.63816,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.59085,
+        "longitude": -46.7408,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58794,
+        "longitude": -46.73627,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63793,
+        "longitude": -47.47799,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58735,
+        "longitude": -46.74025,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63453,
+        "longitude": -47.47746,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58386,
+        "longitude": -46.7397,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.8902,
+        "longitude": -46.30472,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58503,
+        "longitude": -46.73177,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.89674,
+        "longitude": -46.30996,
+        "municipio": "LAVANDEIRA",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.58444,
+        "longitude": -46.73573,
+        "municipio": "ARRAIAS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-09 04:42:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -8.27631,
+        "longitude": -47.83363,
+        "municipio": "GOIATINS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-09 05:25:00",
+        "bioma": "Cerrado"
+      }
+    ],
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.83356,
+            -8.27623
+          ]
+        },
+        "properties": {
+          "latitude": -8.27623,
+          "longitude": -47.83356,
+          "municipio": "GOIATINS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.31006,
+            -12.89228
+          ]
+        },
+        "properties": {
+          "latitude": -12.89228,
+          "longitude": -46.31006,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.73243,
+            -12.58677
+          ]
+        },
+        "properties": {
+          "latitude": -12.58677,
+          "longitude": -46.73243,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.47914,
+            -12.63653
+          ]
+        },
+        "properties": {
+          "latitude": -12.63653,
+          "longitude": -47.47914,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.7398,
+            -12.58531
+          ]
+        },
+        "properties": {
+          "latitude": -12.58531,
+          "longitude": -46.7398,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.31093,
+            -12.89767
+          ]
+        },
+        "properties": {
+          "latitude": -12.89767,
+          "longitude": -46.31093,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.47766,
+            -12.63685
+          ]
+        },
+        "properties": {
+          "latitude": -12.63685,
+          "longitude": -47.47766,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.83891,
+            -8.27521
+          ]
+        },
+        "properties": {
+          "latitude": -8.27521,
+          "longitude": -47.83891,
+          "municipio": "GOIATINS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.73613,
+            -12.58604
+          ]
+        },
+        "properties": {
+          "latitude": -12.58604,
+          "longitude": -46.73613,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.74081,
+            -12.59085
+          ]
+        },
+        "properties": {
+          "latitude": -12.59085,
+          "longitude": -46.74081,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.30545,
+            -12.88763
+          ]
+        },
+        "properties": {
+          "latitude": -12.88763,
+          "longitude": -46.30545,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.30711,
+            -12.89841
+          ]
+        },
+        "properties": {
+          "latitude": -12.89841,
+          "longitude": -46.30711,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.02688,
+            -8.31235
+          ]
+        },
+        "properties": {
+          "latitude": -8.31235,
+          "longitude": -48.02688,
+          "municipio": "ITAPIRATINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.83624,
+            -8.27769
+          ]
+        },
+        "properties": {
+          "latitude": -8.27769,
+          "longitude": -47.83624,
+          "municipio": "GOIATINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.2783,
+            -8.70763
+          ]
+        },
+        "properties": {
+          "latitude": -8.70763,
+          "longitude": -48.2783,
+          "municipio": "GUARAÍ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.70163,
+            -6.87395
+          ]
+        },
+        "properties": {
+          "latitude": -6.87395,
+          "longitude": -48.70163,
+          "municipio": "ARAGOMINAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Amazônia"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.68119,
+            -6.8806
+          ]
+        },
+        "properties": {
+          "latitude": -6.8806,
+          "longitude": -48.68119,
+          "municipio": "ARAGOMINAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Amazônia"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.51582,
+            -9.23416
+          ]
+        },
+        "properties": {
+          "latitude": -9.23416,
+          "longitude": -48.51582,
+          "municipio": "RIO DOS BOIS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.69814,
+            -6.8745
+          ]
+        },
+        "properties": {
+          "latitude": -6.8745,
+          "longitude": -48.69814,
+          "municipio": "ARAGOMINAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Amazônia"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.83677,
+            -8.28101
+          ]
+        },
+        "properties": {
+          "latitude": -8.28101,
+          "longitude": -47.83677,
+          "municipio": "GOIATINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.30939,
+            -12.89317
+          ]
+        },
+        "properties": {
+          "latitude": -12.89317,
+          "longitude": -46.30939,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.63816,
+            -12.80842
+          ]
+        },
+        "properties": {
+          "latitude": -12.80842,
+          "longitude": -46.63816,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.7408,
+            -12.59085
+          ]
+        },
+        "properties": {
+          "latitude": -12.59085,
+          "longitude": -46.7408,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.73627,
+            -12.58794
+          ]
+        },
+        "properties": {
+          "latitude": -12.58794,
+          "longitude": -46.73627,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.47799,
+            -12.63793
+          ]
+        },
+        "properties": {
+          "latitude": -12.63793,
+          "longitude": -47.47799,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.74025,
+            -12.58735
+          ]
+        },
+        "properties": {
+          "latitude": -12.58735,
+          "longitude": -46.74025,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.47746,
+            -12.63453
+          ]
+        },
+        "properties": {
+          "latitude": -12.63453,
+          "longitude": -47.47746,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.7397,
+            -12.58386
+          ]
+        },
+        "properties": {
+          "latitude": -12.58386,
+          "longitude": -46.7397,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.30472,
+            -12.8902
+          ]
+        },
+        "properties": {
+          "latitude": -12.8902,
+          "longitude": -46.30472,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.73177,
+            -12.58503
+          ]
+        },
+        "properties": {
+          "latitude": -12.58503,
+          "longitude": -46.73177,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.30996,
+            -12.89674
+          ]
+        },
+        "properties": {
+          "latitude": -12.89674,
+          "longitude": -46.30996,
+          "municipio": "LAVANDEIRA",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -46.73573,
+            -12.58444
+          ]
+        },
+        "properties": {
+          "latitude": -12.58444,
+          "longitude": -46.73573,
+          "municipio": "ARRAIAS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-09 04:42:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.83363,
+            -8.27631
+          ]
+        },
+        "properties": {
+          "latitude": -8.27631,
+          "longitude": -47.83363,
+          "municipio": "GOIATINS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-09 05:25:00",
+          "bioma": "Cerrado"
+        }
+      }
+    ]
   },
   "erros_atualizacao": {
-    "s2id": "Portal S2ID indisponível (HTTP 403)",
-    "seca_iis3": "Planilha IIS do período publicado não encontrada"
+    "s2id": "Portal S2ID indisponível (HTTP 403)"
   },
   "s2id": {
     "fonte": "S2ID / SEDEC-MIDR",
@@ -1668,7 +2446,7 @@
     "mes_final": 10,
     "periodo": "Janeiro a outubro de 2026",
     "area_queimada_ha": 1716639.37,
-    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/0e0d5b7d2cc4bd6f237e9b598dfdd6bd-e5c713f8c133d105fedbdfee26aae7cd/tiles/{z}/{x}/{y}",
+    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/0e0d5b7d2cc4bd6f237e9b598dfdd6bd-51df4f879b0bf723e2dfe5dcf30baa30/tiles/{z}/{x}/{y}",
     "raster_status": "ok",
     "unidade": "ha",
     "natureza": "Cicatrizes de área queimada mapeadas pelo Monitor do Fogo."
@@ -1677,15 +2455,15 @@
     "status": "ok",
     "periodo": "ultimas 24h",
     "fonte": "CEMADEN",
-    "atualizadoEm": "2026-12-09T01:55:38.075Z",
-    "maiorAcumulado": 45.45,
-    "estacaoMaiorAcumulado": "São João",
-    "municipioMaiorAcumulado": "ARAGUAÍNA",
-    "estacoesCadastradas": 228,
-    "estacoesConsultadas": 53,
-    "estacoesComLeitura": 33,
-    "acima10": 11,
-    "acima30": 4,
+    "atualizadoEm": "2026-12-09T15:01:30.727Z",
+    "maiorAcumulado": 32.8,
+    "estacaoMaiorAcumulado": "G2-171190202A",
+    "municipioMaiorAcumulado": "LAGOA DA CONFUSÃO",
+    "estacoesCadastradas": 229,
+    "estacoesConsultadas": 54,
+    "estacoesComLeitura": 34,
+    "acima10": 7,
+    "acima30": 1,
     "acima50": 0,
     "fontes": {
       "CEMADEN": {
@@ -1693,10 +2471,10 @@
         "status": "ready",
         "label": "Operando",
         "observacao": "Fonte operacional principal para chuva observada 24h.",
-        "estacoesCadastradas": 33,
-        "estacoesConsultadas": 33,
-        "estacoesComLeitura": 33,
-        "atualizadoEm": "2026-12-09 01:54:40 UTC",
+        "estacoesCadastradas": 34,
+        "estacoesConsultadas": 34,
+        "estacoesComLeitura": 34,
+        "atualizadoEm": "2026-12-09 15:00:44 UTC",
         "estacoes": [
           {
             "id": "CEMADEN-170730601A",
@@ -1706,8 +2484,8 @@
             "fonte": "CEMADEN",
             "latitude": -11.34296,
             "longitude": -49.26664,
-            "chuva24h": 17.4,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 15.6,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1721,7 +2499,7 @@
             "latitude": -5.36527,
             "longitude": -48.539,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1734,8 +2512,8 @@
             "fonte": "CEMADEN",
             "latitude": -12.035,
             "longitude": -48.539,
-            "chuva24h": 5,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 6.2,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1748,8 +2526,8 @@
             "fonte": "CEMADEN",
             "latitude": -5.3956,
             "longitude": -47.8114,
-            "chuva24h": 3,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 3.2,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1763,7 +2541,7 @@
             "latitude": -5.25903,
             "longitude": -48.20147,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1776,9 +2554,9 @@
             "fonte": "CEMADEN",
             "latitude": -7.18755,
             "longitude": -48.23527,
-            "chuva24h": 38.03,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "forte",
+            "chuva24h": 2.18,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1790,9 +2568,9 @@
             "fonte": "CEMADEN",
             "latitude": -7.15587,
             "longitude": -48.1888,
-            "chuva24h": 39.49,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "forte",
+            "chuva24h": 2.76,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1804,9 +2582,9 @@
             "fonte": "CEMADEN",
             "latitude": -7.19408,
             "longitude": -48.19586,
-            "chuva24h": 45.45,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "forte",
+            "chuva24h": 4.34,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1818,9 +2596,23 @@
             "fonte": "CEMADEN",
             "latitude": -7.22806,
             "longitude": -48.24461,
-            "chuva24h": 4.95,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 0.59,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
+            "statusLeitura": "valida",
+            "observacao": "Acumulado 24h informado pelo CEMADEN."
+          },
+          {
+            "id": "CEMADEN-170220801A",
+            "codigo": "170220801A",
+            "nome": "Nova Araguantins",
+            "municipio": "ARAGUATINS",
+            "fonte": "CEMADEN",
+            "latitude": -5.65762,
+            "longitude": -48.11147,
+            "chuva24h": 0,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1832,9 +2624,9 @@
             "fonte": "CEMADEN",
             "latitude": -11.8055,
             "longitude": -49.5275,
-            "chuva24h": 38,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "forte",
+            "chuva24h": 20.4,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1847,7 +2639,7 @@
             "latitude": -7.71295,
             "longitude": -47.3093,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1860,9 +2652,9 @@
             "fonte": "CEMADEN",
             "latitude": -6.41126,
             "longitude": -48.53374,
-            "chuva24h": 14.57,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "moderada",
+            "chuva24h": 0.2,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1874,8 +2666,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.71611,
             "longitude": -48.39972,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 0.8,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1889,7 +2681,7 @@
             "latitude": -6.36614,
             "longitude": -48.07425,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1902,8 +2694,8 @@
             "fonte": "CEMADEN",
             "latitude": -6.38166,
             "longitude": -48.06247,
-            "chuva24h": 2.4,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 2.2,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1917,7 +2709,7 @@
             "latitude": -5.464,
             "longitude": -47.8968,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1931,7 +2723,7 @@
             "latitude": -5.47538,
             "longitude": -47.8894,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1945,7 +2737,7 @@
             "latitude": -5.43003,
             "longitude": -47.85794,
             "chuva24h": 6,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1958,8 +2750,8 @@
             "fonte": "CEMADEN",
             "latitude": -5.31875,
             "longitude": -48.03931,
-            "chuva24h": 18,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 18.6,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1972,8 +2764,8 @@
             "fonte": "CEMADEN",
             "latitude": -5.32428,
             "longitude": -48.03409,
-            "chuva24h": 26.4,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 27.2,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1986,9 +2778,9 @@
             "fonte": "CEMADEN",
             "latitude": -9.27346,
             "longitude": -49.95341,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "fraca",
+            "chuva24h": 0,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2000,9 +2792,9 @@
             "fonte": "CEMADEN",
             "latitude": -9.28222,
             "longitude": -49.95326,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "fraca",
+            "chuva24h": 0,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2015,7 +2807,7 @@
             "latitude": -5.7713,
             "longitude": -47.48039,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2029,7 +2821,7 @@
             "latitude": -5.77459,
             "longitude": -47.47793,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2042,9 +2834,9 @@
             "fonte": "CEMADEN",
             "latitude": -10.79377,
             "longitude": -49.62398,
-            "chuva24h": 25.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
-            "status": "moderada",
+            "chuva24h": 32.8,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
+            "status": "forte",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2056,8 +2848,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.78287,
             "longitude": -49.61681,
-            "chuva24h": 14.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 20.6,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2071,7 +2863,7 @@
             "latitude": -12.61455,
             "longitude": -47.88209,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2085,7 +2877,7 @@
             "latitude": -12.62006,
             "longitude": -47.86848,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2098,8 +2890,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.44846,
             "longitude": -49.16758,
-            "chuva24h": 15.2,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 16.6,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2112,8 +2904,8 @@
             "fonte": "CEMADEN",
             "latitude": -10.44163,
             "longitude": -49.181,
-            "chuva24h": 6.8,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "chuva24h": 8.6,
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2127,7 +2919,7 @@
             "latitude": -6.32722,
             "longitude": -47.42812,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2141,7 +2933,7 @@
             "latitude": -6.33796,
             "longitude": -47.4185,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2155,7 +2947,7 @@
             "latitude": -6.31512,
             "longitude": -47.42296,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-09 01:54:40 UTC",
+            "atualizadoEm": "2026-12-09 15:00:44 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2489,7 +3281,7 @@
         "estacoesConsultadas": 0,
         "estacoesComLeitura": 0,
         "atualizadoEm": null,
-        "ultimaTentativa": "2026-12-09T01:55:38.075Z",
+        "ultimaTentativa": "2026-12-09T15:01:30.727Z",
         "estacoes": [],
         "todasEstacoes": [
           {
@@ -5136,40 +5928,39 @@
   "qualidade_fontes": {
     "focos_calor_inpe": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-09T01:55:25.321Z",
-      "ultimoSucesso": "2026-12-09T01:55:26.370Z"
+      "ultimaTentativa": "2026-12-09T15:01:12.312Z",
+      "ultimoSucesso": "2026-12-09T15:01:13.469Z"
     },
     "alertas_cemaden": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-09T01:55:26.370Z",
-      "ultimoSucesso": "2026-12-09T01:55:27.536Z"
+      "ultimaTentativa": "2026-12-09T15:01:13.469Z",
+      "ultimoSucesso": "2026-12-09T15:01:14.383Z"
     },
     "avisos_inmet": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-09T01:55:27.536Z",
-      "ultimoSucesso": "2026-12-09T01:55:29.662Z"
+      "ultimaTentativa": "2026-12-09T15:01:14.383Z",
+      "ultimoSucesso": "2026-12-09T15:01:17.272Z"
     },
     "chuva_observada": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-09T01:55:29.662Z",
-      "ultimoSucesso": "2026-12-09T01:55:38.075Z"
+      "ultimaTentativa": "2026-12-09T15:01:17.272Z",
+      "ultimoSucesso": "2026-12-09T15:01:30.727Z"
     },
     "seca_iis3": {
-      "status": "erro",
-      "ultimaTentativa": "2026-12-09T01:55:41Z",
-      "ultimoSucesso": "2026-11-05T15:35:15Z",
-      "erro": "Planilha IIS do período publicado não encontrada"
+      "status": "ok",
+      "ultimaTentativa": "2026-12-09T15:01:32Z",
+      "ultimoSucesso": "2026-12-09T15:01:42Z"
     },
     "s2id": {
       "status": "erro",
-      "ultimaTentativa": "2026-12-09T01:55:38.075Z",
+      "ultimaTentativa": "2026-12-09T15:01:30.727Z",
       "ultimoSucesso": "2026-10-14T12:36:33.785Z",
       "erro": "Portal S2ID indisponível (HTTP 403)"
     },
     "area_queimada_mapbiomas": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-09T01:55:40.582Z",
-      "ultimoSucesso": "2026-12-09T01:55:41.299Z"
+      "ultimaTentativa": "2026-12-09T15:01:31.501Z",
+      "ultimoSucesso": "2026-12-09T15:01:32.385Z"
     }
   }
 }
