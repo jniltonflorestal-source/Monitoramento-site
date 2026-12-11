@@ -1,17 +1,27 @@
 {
-  "atualizado_em": "2026-12-10T23:01:45Z",
+  "atualizado_em": "2026-12-11T12:07:30Z",
   "resumo": {
     "alertas_cemaden_to": 0,
     "alertas_cemaden_to_nivel_maximo": "Sem alerta vigente",
     "estacoes_fluviometricas_ana": null,
-    "focos_calor_24h": 147,
+    "focos_calor_24h": 66,
     "area_queimada_ano_ha": 1734003.93,
-    "chuva_24h_mm": 50.2,
-    "estacoes_operando": 33,
-    "avisos_inmet_to_hoje": 1,
-    "avisos_inmet_to_futuro": 2,
+    "chuva_24h_mm": null,
+    "estacoes_operando": 0,
+    "avisos_inmet_to_hoje": 2,
+    "avisos_inmet_to_futuro": 1,
     "avisos_inmet_to_severidade_maxima": "Grande Perigo",
     "avisos_inmet_detalhes": [
+      {
+        "title": "Vigente hoje: Baixa Umidade",
+        "detail": "Perigo Potencial | 2026-12-11 10:00 até 2026-12-11 22:00",
+        "location": "Mateiros.",
+        "municipalityCodes": [
+          "1712702"
+        ],
+        "municipalityCoverageComplete": true,
+        "sourceId": 28864
+      },
       {
         "title": "Vigente hoje: Onda de Calor",
         "detail": "Grande Perigo | 2026-12-09 10:55 até 2026-12-14 23:59",
@@ -43,16 +53,6 @@
         ],
         "municipalityCoverageComplete": true,
         "sourceId": 28863
-      },
-      {
-        "title": "Previsto: Baixa Umidade",
-        "detail": "Perigo Potencial | 2026-12-11 10:00 até 2026-12-11 22:00",
-        "location": "Mateiros.",
-        "municipalityCodes": [
-          "1712702"
-        ],
-        "municipalityCoverageComplete": true,
-        "sourceId": 28864
       }
     ],
     "municipios_s2id_vigentes": 2,
@@ -63,7 +63,7 @@
     {
       "icon": "cloud-rain",
       "label": "Chuvas",
-      "description": "50,2 mm acumulados nas últimas 24h",
+      "description": "null mm acumulados nas últimas 24h",
       "value": "Monitoramento"
     },
     {
@@ -75,19 +75,19 @@
     {
       "icon": "flame",
       "label": "Focos de calor",
-      "description": "147 focos registrados no arquivo diário do INPE",
+      "description": "66 focos registrados no arquivo diário do INPE",
       "value": "Ativo"
     },
     {
       "icon": "radio-tower",
       "label": "Rede operacional",
-      "description": "33 estacoes ou pontos em acompanhamento",
+      "description": "0 estacoes ou pontos em acompanhamento",
       "value": "24h"
     }
   ],
   "fontes": {
     "alertas": "CEMADEN",
-    "chuva": "CEMADEN",
+    "chuva": "CEMADEN / INMET / ANA / SEMARH",
     "rios": "ANA / Telemetria",
     "focos": "INPE Queimadas",
     "area_queimada": "MapBiomas Fogo / INPE AQ",
@@ -111,7 +111,7 @@
     "fonte": "CEMADEN/MCTI · IIS-3 municipal",
     "fonte_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-novembro-2026",
     "arquivo_url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-novembro-2026/IIS_Brasil_2026_11.xlsx",
-    "atualizado_em": "2026-12-10T23:01:45Z",
+    "atualizado_em": "2026-12-11T12:07:30Z",
     "referencia": "2026-11-01T00:00:00Z",
     "referencia_anterior": "2026-10-01T00:00:00Z",
     "situacao_geral": "Moderada",
@@ -1528,1189 +1528,541 @@
   },
   "focos_calor": {
     "status": "ok",
-    "quantidade24h": 147,
-    "quantidadeMapa": 147,
+    "quantidade24h": 66,
+    "quantidadeMapa": 66,
     "periodo": "Arquivo diario INPE",
     "fonte": "INPE Queimadas",
-    "atualizadoEm": "2026-12-10T23:00:51.106Z",
-    "referenciaArquivo": "20261210",
-    "csv_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261210.csv",
+    "atualizadoEm": "2026-12-11T12:06:42.304Z",
+    "referenciaArquivo": "20261211",
+    "csv_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261211.csv",
     "observacao": "Dados filtrados para o Tocantins a partir do arquivo diario Brasil do INPE Queimadas.",
     "pontos_24h": [
       {
-        "latitude": -9.2455,
-        "longitude": -48.511,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "GOES-19",
-        "data_hora_gmt": "2026-12-10 00:10:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.2385,
-        "longitude": -48.506199,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "METOP-B",
-        "data_hora_gmt": "2026-12-10 00:24:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.241,
-        "longitude": -48.5168,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "METOP-B",
-        "data_hora_gmt": "2026-12-10 00:24:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -8.856,
-        "longitude": -48.632099,
-        "municipio": "GUARAÍ",
-        "satelite": "METOP-B",
-        "data_hora_gmt": "2026-12-10 00:24:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -8.8512,
-        "longitude": -48.6236,
-        "municipio": "GUARAÍ",
-        "satelite": "METOP-C",
-        "data_hora_gmt": "2026-12-10 00:46:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -9.2382,
-        "longitude": -48.512001,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "METOP-C",
-        "data_hora_gmt": "2026-12-10 00:46:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.2349,
-        "longitude": -48.497898,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "METOP-C",
-        "data_hora_gmt": "2026-12-10 00:46:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.2365,
-        "longitude": -48.505001,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "METOP-C",
-        "data_hora_gmt": "2026-12-10 00:46:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.58479,
-        "longitude": -46.73522,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.23615,
-        "longitude": -48.50794,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.24011,
-        "longitude": -48.50861,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.23703,
-        "longitude": -48.50284,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.24098,
-        "longitude": -48.50352,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.58415,
-        "longitude": -46.73908,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.29729,
-        "longitude": -47.99961,
-        "municipio": "PALMAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 04:23:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.23629,
-        "longitude": -48.50277,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:03:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.23928,
-        "longitude": -48.50714,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:03:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.24123,
-        "longitude": -48.50352,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:03:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -8.85557,
-        "longitude": -48.62693,
-        "municipio": "GUARAÍ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:03:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -9.24006,
-        "longitude": -48.50146,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:03:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.12987,
-        "longitude": -49.24976,
-        "municipio": "CRIXÁS DO TOCANTINS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 05:05:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.23175,
-        "longitude": -48.50304,
-        "municipio": "RIO DOS BOIS",
-        "satelite": "AQUA_M-M",
-        "data_hora_gmt": "2026-12-10 06:52:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97178,
-        "longitude": -46.88042,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 15:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.57627,
-        "longitude": -46.97714,
-        "municipio": "DIANÓPOLIS",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.64685,
-        "longitude": -49.73183,
-        "municipio": "FORMOSO DO ARAGUAIA",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77325,
-        "longitude": -47.44905,
+        "latitude": -12.646,
+        "longitude": -47.479401,
         "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.64349,
-        "longitude": -47.47241,
+        "latitude": -9.4544,
+        "longitude": -47.439098,
+        "municipio": "RIO SONO",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6378,
+        "longitude": -47.488602,
         "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.77078,
-        "longitude": -47.44481,
+        "latitude": -12.2155,
+        "longitude": -47.9972,
         "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.64398,
+        "latitude": -12.6444,
+        "longitude": -47.472401,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.4528,
+        "longitude": -47.432098,
+        "municipio": "RIO SONO",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6346,
+        "longitude": -47.474602,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.7733,
+        "longitude": -47.4501,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6362,
+        "longitude": -47.481602,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.2669,
+        "longitude": -47.341499,
+        "municipio": "NOVO ACORDO",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.7717,
+        "longitude": -47.4431,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.581,
+        "longitude": -47.928799,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.5795,
+        "longitude": -47.921799,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6476,
+        "longitude": -47.486401,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-B",
+        "data_hora_gmt": "2026-12-11 00:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6418,
+        "longitude": -47.469601,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6437,
+        "longitude": -47.478802,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6339,
+        "longitude": -47.4809,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.632,
+        "longitude": -47.471699,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.4556,
+        "longitude": -47.429001,
+        "municipio": "RIO SONO",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.6359,
+        "longitude": -47.490101,
+        "municipio": "PARANÃ",
+        "satelite": "METOP-C",
+        "data_hora_gmt": "2026-12-11 00:26:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.45182,
+        "longitude": -47.43425,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.77011,
+        "longitude": -47.45034,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.45235,
+        "longitude": -47.4313,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.21635,
+        "longitude": -47.99563,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63125,
+        "longitude": -47.48007,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.64124,
+        "longitude": -47.4783,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.64172,
         "longitude": -47.47681,
         "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.64623,
-        "longitude": -47.47594,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.95618,
-        "longitude": -48.22058,
-        "municipio": "MONTE DO CARMO",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63483,
-        "longitude": -47.48143,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.38664,
-        "longitude": -46.72451,
-        "municipio": "TAGUATINGA",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63975,
-        "longitude": -47.4721,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.95507,
-        "longitude": -48.22095,
-        "municipio": "MONTE DO CARMO",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.38098,
-        "longitude": -46.72506,
-        "municipio": "TAGUATINGA",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.64027,
-        "longitude": -47.47647,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77129,
-        "longitude": -47.4493,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77673,
-        "longitude": -47.44417,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77271,
-        "longitude": -47.44458,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 16:00:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.6643,
-        "longitude": -48.20934,
+        "latitude": -12.64023,
+        "longitude": -47.48356,
         "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.7744,
-        "longitude": -47.4411,
+        "latitude": -9.45684,
+        "longitude": -47.43521,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63649,
+        "longitude": -47.4773,
         "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.59002,
-        "longitude": -47.92301,
+        "latitude": -12.636,
+        "longitude": -47.48108,
         "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.8464,
-        "longitude": -46.60582,
-        "municipio": "NOVO JARDIM",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.38346,
-        "longitude": -46.72464,
-        "municipio": "TAGUATINGA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.7716,
-        "longitude": -47.44535,
+        "latitude": -12.64076,
+        "longitude": -47.48208,
         "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.63625,
-        "longitude": -47.47974,
+        "latitude": -12.63697,
+        "longitude": -47.47581,
         "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -13.13378,
-        "longitude": -47.10115,
-        "municipio": "ARRAIAS",
+        "latitude": -10.26354,
+        "longitude": -47.3425,
+        "municipio": "NOVO ACORDO",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.52886,
-        "longitude": -46.65598,
-        "municipio": "TAGUATINGA",
+        "latitude": -12.63173,
+        "longitude": -47.47632,
+        "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.38694,
-        "longitude": -46.72406,
-        "municipio": "TAGUATINGA",
+        "latitude": -12.57601,
+        "longitude": -47.92467,
+        "municipio": "PARANÃ",
         "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "data_hora_gmt": "2026-12-11 04:04:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.55808,
-        "longitude": -47.57444,
+        "latitude": -12.77111,
+        "longitude": -47.44505,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63548,
+        "longitude": -47.48257,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-11 04:04:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.25254,
+        "longitude": -48.92657,
+        "municipio": "PARAÍSO DO TOCANTINS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.0309,
+        "longitude": -47.82948,
         "municipio": "NATIVIDADE",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.58332,
-        "longitude": -47.9241,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.67375,
-        "longitude": -48.20417,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.57617,
-        "longitude": -46.97742,
-        "municipio": "DIANÓPOLIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97241,
-        "longitude": -46.87883,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.83585,
-        "longitude": -46.60759,
-        "municipio": "NOVO JARDIM",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.56149,
-        "longitude": -47.57387,
-        "municipio": "NATIVIDADE",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.70249,
-        "longitude": -47.42321,
-        "municipio": "ALMAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63854,
-        "longitude": -49.07826,
-        "municipio": "ALVORADA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.54107,
-        "longitude": -46.81854,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.82835,
-        "longitude": -46.31673,
-        "municipio": "LAVANDEIRA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77838,
-        "longitude": -47.44423,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97585,
-        "longitude": -46.87825,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63905,
-        "longitude": -47.47547,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.54044,
-        "longitude": -46.81467,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.5295,
-        "longitude": -46.65992,
-        "municipio": "TAGUATINGA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.67708,
-        "longitude": -48.20365,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97302,
-        "longitude": -46.88269,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.99336,
-        "longitude": -47.15829,
-        "municipio": "CONCEIÇÃO DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.53299,
-        "longitude": -46.65932,
-        "municipio": "TAGUATINGA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63964,
-        "longitude": -47.47918,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97647,
-        "longitude": -46.8821,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.84688,
-        "longitude": -46.60636,
-        "municipio": "NOVO JARDIM",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.60343,
-        "longitude": -48.0413,
-        "municipio": "CHAPADA DA NATIVIDADE",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.75979,
-        "longitude": -46.34018,
-        "municipio": "LAVANDEIRA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.00171,
-        "longitude": -48.59619,
-        "municipio": "PEIXE",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.84092,
-        "longitude": -48.01685,
-        "municipio": "SÃO VALÉRIO",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.53981,
-        "longitude": -46.81079,
-        "municipio": "ARRAIAS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.47115,
-        "longitude": -47.40792,
-        "municipio": "PARANÃ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.99788,
-        "longitude": -46.48922,
-        "municipio": "PONTE ALTA DO BOM JESUS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:56:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.60646,
-        "longitude": -46.64121,
-        "municipio": "LIZARDA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.59996,
-        "longitude": -46.64666,
-        "municipio": "LIZARDA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.96079,
-        "longitude": -49.13547,
-        "municipio": "DIVINÓPOLIS DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.59927,
-        "longitude": -46.64248,
-        "municipio": "LIZARDA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.95613,
-        "longitude": -48.06924,
-        "municipio": "MONTE DO CARMO",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.34188,
-        "longitude": -48.41453,
-        "municipio": "ARAGUATINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -6.26183,
-        "longitude": -48.16209,
-        "municipio": "ANANÁS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -6.3532,
-        "longitude": -47.46231,
-        "municipio": "TOCANTINÓPOLIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.29007,
-        "longitude": -48.45856,
-        "municipio": "ESPERANTINA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -11.07398,
-        "longitude": -47.06762,
-        "municipio": "PONTE ALTA DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.91726,
-        "longitude": -47.49886,
-        "municipio": "MAURILÂNDIA DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.28199,
-        "longitude": -47.44304,
-        "municipio": "TOCANTINÓPOLIS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.14305,
-        "longitude": -49.19178,
-        "municipio": "CRIXÁS DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.60287,
-        "longitude": -46.64184,
-        "municipio": "LIZARDA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.36592,
-        "longitude": -47.69767,
-        "municipio": "NAZARÉ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.44972,
-        "longitude": -49.49414,
-        "municipio": "PIUM",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.34128,
-        "longitude": -48.4107,
-        "municipio": "ARAGUATINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -9.95747,
-        "longitude": -49.13598,
-        "municipio": "DIVINÓPOLIS DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -10.20664,
-        "longitude": -49.76966,
-        "municipio": "PIUM",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.5229,
-        "longitude": -47.7766,
-        "municipio": "SANTA TEREZINHA DO TOCANTINS",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.36946,
-        "longitude": -47.69705,
-        "municipio": "NAZARÉ",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.60355,
-        "longitude": -46.64603,
-        "municipio": "LIZARDA",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.37373,
-        "longitude": -47.64662,
-        "municipio": "CHAPADA DA NATIVIDADE",
-        "satelite": "NOAA-20",
-        "data_hora_gmt": "2026-12-10 16:58:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.88697,
-        "longitude": -47.84425,
+        "latitude": -12.21636,
+        "longitude": -47.99635,
         "municipio": "PARANÃ",
         "satelite": "NOAA-21",
-        "data_hora_gmt": "2026-12-10 17:41:00",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.71929,
-        "longitude": -47.16424,
-        "municipio": "ARRAIAS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.43221,
-        "longitude": -48.33836,
-        "municipio": "SÃO SALVADOR DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.59196,
-        "longitude": -48.99973,
-        "municipio": "DUERÉ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.08084,
-        "longitude": -47.06982,
-        "municipio": "PONTE ALTA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.63468,
-        "longitude": -47.47888,
+        "latitude": -12.63853,
+        "longitude": -47.47677,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.97174,
-        "longitude": -46.45345,
-        "municipio": "PONTE ALTA DO BOM JESUS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77878,
-        "longitude": -47.45498,
-        "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.00735,
-        "longitude": -48.60221,
+        "latitude": -12.00199,
+        "longitude": -48.59465,
         "municipio": "PEIXE",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -9.59857,
-        "longitude": -46.64781,
-        "municipio": "LIZARDA",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.97423,
-        "longitude": -46.87884,
-        "municipio": "ARRAIAS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -11.59345,
-        "longitude": -49.01071,
-        "municipio": "GURUPI",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.92624,
-        "longitude": -47.84529,
+        "latitude": -12.63449,
+        "longitude": -47.4762,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.00589,
-        "longitude": -48.5916,
-        "municipio": "PEIXE",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.64374,
-        "longitude": -47.47755,
+        "latitude": -12.57778,
+        "longitude": -47.92635,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -10.51797,
-        "longitude": -49.39183,
-        "municipio": "CRISTALÂNDIA",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.64511,
-        "longitude": -47.48712,
+        "latitude": -12.64305,
+        "longitude": -47.47372,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.57895,
-        "longitude": -47.93117,
+        "latitude": -12.64256,
+        "longitude": -47.47733,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.07953,
-        "longitude": -47.0608,
-        "municipio": "PONTE ALTA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.57755,
-        "longitude": -47.92116,
+        "latitude": -12.34492,
+        "longitude": -48.19198,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.41604,
-        "longitude": -47.17703,
-        "municipio": "ARRAIAS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "latitude": -10.52156,
+        "longitude": -48.02443,
+        "municipio": "MONTE DO CARMO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.68083,
-        "longitude": -48.21047,
+        "latitude": -12.77079,
+        "longitude": -47.44835,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.06509,
-        "longitude": -49.56934,
-        "municipio": "SANTA RITA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "latitude": -12.03091,
+        "longitude": -47.82711,
+        "municipio": "NATIVIDADE",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -11.13341,
-        "longitude": -49.24928,
-        "municipio": "CRIXÁS DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.77742,
-        "longitude": -47.44539,
+        "latitude": -12.63804,
+        "longitude": -47.48037,
         "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -12.71797,
-        "longitude": -47.15489,
-        "municipio": "ARRAIAS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.93547,
-        "longitude": -47.84391,
-        "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.77455,
-        "longitude": -47.61084,
-        "municipio": "DARCINÓPOLIS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -9.60733,
-        "longitude": -46.64648,
-        "municipio": "LIZARDA",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.6794,
-        "longitude": -48.20008,
-        "municipio": "PARANÃ",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -12.53476,
-        "longitude": -46.65932,
-        "municipio": "TAGUATINGA",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:04:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.94869,
-        "longitude": -47.59221,
-        "municipio": "MAURILÂNDIA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.68073,
-        "longitude": -47.97954,
-        "municipio": "ARAGUATINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
+        "latitude": -9.245,
+        "longitude": -48.74095,
+        "municipio": "MIRANORTE",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Amazônia"
       },
       {
-        "latitude": -6.13231,
-        "longitude": -48.08974,
-        "municipio": "ANANÁS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.56529,
-        "longitude": -47.89524,
-        "municipio": "DARCINÓPOLIS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.35292,
-        "longitude": -47.46261,
-        "municipio": "TOCANTINÓPOLIS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.564,
-        "longitude": -47.88636,
-        "municipio": "DARCINÓPOLIS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -6.52087,
-        "longitude": -47.77542,
-        "municipio": "SANTA TEREZINHA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.9155,
-        "longitude": -47.50451,
-        "municipio": "MAURILÂNDIA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Cerrado"
-      },
-      {
-        "latitude": -5.54393,
-        "longitude": -48.18382,
-        "municipio": "ARAGUATINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
+        "latitude": -9.24562,
+        "longitude": -48.73678,
+        "municipio": "MIRANORTE",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Amazônia"
       },
       {
-        "latitude": -5.88925,
-        "longitude": -47.50843,
-        "municipio": "MAURILÂNDIA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
+        "latitude": -9.45877,
+        "longitude": -47.43186,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -6.26776,
-        "longitude": -48.26498,
-        "municipio": "ANANÁS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
-        "bioma": "Amazônia"
-      },
-      {
-        "latitude": -5.88796,
-        "longitude": -47.49968,
-        "municipio": "MAURILÂNDIA DO TOCANTINS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
+        "latitude": -11.60081,
+        "longitude": -48.0429,
+        "municipio": "CHAPADA DA NATIVIDADE",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       },
       {
-        "latitude": -6.23786,
-        "longitude": -47.81496,
-        "municipio": "LUZINÓPOLIS",
-        "satelite": "AQUA_M-T",
-        "data_hora_gmt": "2026-12-10 19:06:00",
+        "latitude": -12.77127,
+        "longitude": -47.44476,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.57846,
+        "longitude": -47.92133,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.26539,
+        "longitude": -47.34102,
+        "municipio": "NOVO ACORDO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.4549,
+        "longitude": -47.43127,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.21936,
+        "longitude": -47.9951,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.64208,
+        "longitude": -47.48093,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.63401,
+        "longitude": -47.47981,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -6.56209,
+        "longitude": -47.88713,
+        "municipio": "DARCINÓPOLIS",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.45103,
+        "longitude": -47.43072,
+        "municipio": "RIO SONO",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -12.22024,
+        "longitude": -47.99692,
+        "municipio": "PARANÃ",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-11 04:46:00",
         "bioma": "Cerrado"
       }
     ],
@@ -2720,466 +2072,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -48.511,
-            -9.2455
+            -47.479401,
+            -12.646
           ]
         },
         "properties": {
-          "latitude": -9.2455,
-          "longitude": -48.511,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "GOES-19",
-          "data_hora_gmt": "2026-12-10 00:10:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.506199,
-            -9.2385
-          ]
-        },
-        "properties": {
-          "latitude": -9.2385,
-          "longitude": -48.506199,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "METOP-B",
-          "data_hora_gmt": "2026-12-10 00:24:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.5168,
-            -9.241
-          ]
-        },
-        "properties": {
-          "latitude": -9.241,
-          "longitude": -48.5168,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "METOP-B",
-          "data_hora_gmt": "2026-12-10 00:24:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.632099,
-            -8.856
-          ]
-        },
-        "properties": {
-          "latitude": -8.856,
-          "longitude": -48.632099,
-          "municipio": "GUARAÍ",
-          "satelite": "METOP-B",
-          "data_hora_gmt": "2026-12-10 00:24:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.6236,
-            -8.8512
-          ]
-        },
-        "properties": {
-          "latitude": -8.8512,
-          "longitude": -48.6236,
-          "municipio": "GUARAÍ",
-          "satelite": "METOP-C",
-          "data_hora_gmt": "2026-12-10 00:46:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.512001,
-            -9.2382
-          ]
-        },
-        "properties": {
-          "latitude": -9.2382,
-          "longitude": -48.512001,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "METOP-C",
-          "data_hora_gmt": "2026-12-10 00:46:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.497898,
-            -9.2349
-          ]
-        },
-        "properties": {
-          "latitude": -9.2349,
-          "longitude": -48.497898,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "METOP-C",
-          "data_hora_gmt": "2026-12-10 00:46:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.505001,
-            -9.2365
-          ]
-        },
-        "properties": {
-          "latitude": -9.2365,
-          "longitude": -48.505001,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "METOP-C",
-          "data_hora_gmt": "2026-12-10 00:46:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.73522,
-            -12.58479
-          ]
-        },
-        "properties": {
-          "latitude": -12.58479,
-          "longitude": -46.73522,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50794,
-            -9.23615
-          ]
-        },
-        "properties": {
-          "latitude": -9.23615,
-          "longitude": -48.50794,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50861,
-            -9.24011
-          ]
-        },
-        "properties": {
-          "latitude": -9.24011,
-          "longitude": -48.50861,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50284,
-            -9.23703
-          ]
-        },
-        "properties": {
-          "latitude": -9.23703,
-          "longitude": -48.50284,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50352,
-            -9.24098
-          ]
-        },
-        "properties": {
-          "latitude": -9.24098,
-          "longitude": -48.50352,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.73908,
-            -12.58415
-          ]
-        },
-        "properties": {
-          "latitude": -12.58415,
-          "longitude": -46.73908,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.99961,
-            -10.29729
-          ]
-        },
-        "properties": {
-          "latitude": -10.29729,
-          "longitude": -47.99961,
-          "municipio": "PALMAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 04:23:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50277,
-            -9.23629
-          ]
-        },
-        "properties": {
-          "latitude": -9.23629,
-          "longitude": -48.50277,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:03:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50714,
-            -9.23928
-          ]
-        },
-        "properties": {
-          "latitude": -9.23928,
-          "longitude": -48.50714,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:03:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50352,
-            -9.24123
-          ]
-        },
-        "properties": {
-          "latitude": -9.24123,
-          "longitude": -48.50352,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:03:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.62693,
-            -8.85557
-          ]
-        },
-        "properties": {
-          "latitude": -8.85557,
-          "longitude": -48.62693,
-          "municipio": "GUARAÍ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:03:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50146,
-            -9.24006
-          ]
-        },
-        "properties": {
-          "latitude": -9.24006,
-          "longitude": -48.50146,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:03:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.24976,
-            -11.12987
-          ]
-        },
-        "properties": {
-          "latitude": -11.12987,
-          "longitude": -49.24976,
-          "municipio": "CRIXÁS DO TOCANTINS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 05:05:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.50304,
-            -9.23175
-          ]
-        },
-        "properties": {
-          "latitude": -9.23175,
-          "longitude": -48.50304,
-          "municipio": "RIO DOS BOIS",
-          "satelite": "AQUA_M-M",
-          "data_hora_gmt": "2026-12-10 06:52:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.88042,
-            -12.97178
-          ]
-        },
-        "properties": {
-          "latitude": -12.97178,
-          "longitude": -46.88042,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 15:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.97714,
-            -11.57627
-          ]
-        },
-        "properties": {
-          "latitude": -11.57627,
-          "longitude": -46.97714,
-          "municipio": "DIANÓPOLIS",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.73183,
-            -11.64685
-          ]
-        },
-        "properties": {
-          "latitude": -11.64685,
-          "longitude": -49.73183,
-          "municipio": "FORMOSO DO ARAGUAIA",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44905,
-            -12.77325
-          ]
-        },
-        "properties": {
-          "latitude": -12.77325,
-          "longitude": -47.44905,
+          "latitude": -12.646,
+          "longitude": -47.479401,
           "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3188,16 +2090,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.47241,
-            -12.64349
+            -47.439098,
+            -9.4544
           ]
         },
         "properties": {
-          "latitude": -12.64349,
-          "longitude": -47.47241,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
+          "latitude": -9.4544,
+          "longitude": -47.439098,
+          "municipio": "RIO SONO",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3206,16 +2108,430 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.44481,
-            -12.77078
+            -47.488602,
+            -12.6378
           ]
         },
         "properties": {
-          "latitude": -12.77078,
-          "longitude": -47.44481,
+          "latitude": -12.6378,
+          "longitude": -47.488602,
           "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.9972,
+            -12.2155
+          ]
+        },
+        "properties": {
+          "latitude": -12.2155,
+          "longitude": -47.9972,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.472401,
+            -12.6444
+          ]
+        },
+        "properties": {
+          "latitude": -12.6444,
+          "longitude": -47.472401,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.432098,
+            -9.4528
+          ]
+        },
+        "properties": {
+          "latitude": -9.4528,
+          "longitude": -47.432098,
+          "municipio": "RIO SONO",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.474602,
+            -12.6346
+          ]
+        },
+        "properties": {
+          "latitude": -12.6346,
+          "longitude": -47.474602,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4501,
+            -12.7733
+          ]
+        },
+        "properties": {
+          "latitude": -12.7733,
+          "longitude": -47.4501,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.481602,
+            -12.6362
+          ]
+        },
+        "properties": {
+          "latitude": -12.6362,
+          "longitude": -47.481602,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.341499,
+            -10.2669
+          ]
+        },
+        "properties": {
+          "latitude": -10.2669,
+          "longitude": -47.341499,
+          "municipio": "NOVO ACORDO",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4431,
+            -12.7717
+          ]
+        },
+        "properties": {
+          "latitude": -12.7717,
+          "longitude": -47.4431,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.928799,
+            -12.581
+          ]
+        },
+        "properties": {
+          "latitude": -12.581,
+          "longitude": -47.928799,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.921799,
+            -12.5795
+          ]
+        },
+        "properties": {
+          "latitude": -12.5795,
+          "longitude": -47.921799,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.486401,
+            -12.6476
+          ]
+        },
+        "properties": {
+          "latitude": -12.6476,
+          "longitude": -47.486401,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-B",
+          "data_hora_gmt": "2026-12-11 00:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.469601,
+            -12.6418
+          ]
+        },
+        "properties": {
+          "latitude": -12.6418,
+          "longitude": -47.469601,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.478802,
+            -12.6437
+          ]
+        },
+        "properties": {
+          "latitude": -12.6437,
+          "longitude": -47.478802,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4809,
+            -12.6339
+          ]
+        },
+        "properties": {
+          "latitude": -12.6339,
+          "longitude": -47.4809,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.471699,
+            -12.632
+          ]
+        },
+        "properties": {
+          "latitude": -12.632,
+          "longitude": -47.471699,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.429001,
+            -9.4556
+          ]
+        },
+        "properties": {
+          "latitude": -9.4556,
+          "longitude": -47.429001,
+          "municipio": "RIO SONO",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.490101,
+            -12.6359
+          ]
+        },
+        "properties": {
+          "latitude": -12.6359,
+          "longitude": -47.490101,
+          "municipio": "PARANÃ",
+          "satelite": "METOP-C",
+          "data_hora_gmt": "2026-12-11 00:26:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.43425,
+            -9.45182
+          ]
+        },
+        "properties": {
+          "latitude": -9.45182,
+          "longitude": -47.43425,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.45034,
+            -12.77011
+          ]
+        },
+        "properties": {
+          "latitude": -12.77011,
+          "longitude": -47.45034,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4313,
+            -9.45235
+          ]
+        },
+        "properties": {
+          "latitude": -9.45235,
+          "longitude": -47.4313,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.99563,
+            -12.21635
+          ]
+        },
+        "properties": {
+          "latitude": -12.21635,
+          "longitude": -47.99563,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.48007,
+            -12.63125
+          ]
+        },
+        "properties": {
+          "latitude": -12.63125,
+          "longitude": -47.48007,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4783,
+            -12.64124
+          ]
+        },
+        "properties": {
+          "latitude": -12.64124,
+          "longitude": -47.4783,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3225,15 +2541,15 @@
           "type": "Point",
           "coordinates": [
             -47.47681,
-            -12.64398
+            -12.64172
           ]
         },
         "properties": {
-          "latitude": -12.64398,
+          "latitude": -12.64172,
           "longitude": -47.47681,
           "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3242,214 +2558,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.47594,
-            -12.64623
+            -47.48356,
+            -12.64023
           ]
         },
         "properties": {
-          "latitude": -12.64623,
-          "longitude": -47.47594,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.22058,
-            -10.95618
-          ]
-        },
-        "properties": {
-          "latitude": -10.95618,
-          "longitude": -48.22058,
-          "municipio": "MONTE DO CARMO",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.48143,
-            -12.63483
-          ]
-        },
-        "properties": {
-          "latitude": -12.63483,
-          "longitude": -47.48143,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.72451,
-            -12.38664
-          ]
-        },
-        "properties": {
-          "latitude": -12.38664,
-          "longitude": -46.72451,
-          "municipio": "TAGUATINGA",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.4721,
-            -12.63975
-          ]
-        },
-        "properties": {
-          "latitude": -12.63975,
-          "longitude": -47.4721,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.22095,
-            -10.95507
-          ]
-        },
-        "properties": {
-          "latitude": -10.95507,
-          "longitude": -48.22095,
-          "municipio": "MONTE DO CARMO",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.72506,
-            -12.38098
-          ]
-        },
-        "properties": {
-          "latitude": -12.38098,
-          "longitude": -46.72506,
-          "municipio": "TAGUATINGA",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.47647,
-            -12.64027
-          ]
-        },
-        "properties": {
-          "latitude": -12.64027,
-          "longitude": -47.47647,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.4493,
-            -12.77129
-          ]
-        },
-        "properties": {
-          "latitude": -12.77129,
-          "longitude": -47.4493,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44417,
-            -12.77673
-          ]
-        },
-        "properties": {
-          "latitude": -12.77673,
-          "longitude": -47.44417,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44458,
-            -12.77271
-          ]
-        },
-        "properties": {
-          "latitude": -12.77271,
-          "longitude": -47.44458,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 16:00:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.20934,
-            -12.6643
-          ]
-        },
-        "properties": {
-          "latitude": -12.6643,
-          "longitude": -48.20934,
+          "latitude": -12.64023,
+          "longitude": -47.48356,
           "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3458,16 +2576,34 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.4411,
-            -12.7744
+            -47.43521,
+            -9.45684
           ]
         },
         "properties": {
-          "latitude": -12.7744,
-          "longitude": -47.4411,
+          "latitude": -9.45684,
+          "longitude": -47.43521,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.4773,
+            -12.63649
+          ]
+        },
+        "properties": {
+          "latitude": -12.63649,
+          "longitude": -47.4773,
           "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3476,16 +2612,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.92301,
-            -12.59002
+            -47.48108,
+            -12.636
           ]
         },
         "properties": {
-          "latitude": -12.59002,
-          "longitude": -47.92301,
+          "latitude": -12.636,
+          "longitude": -47.48108,
           "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3494,52 +2630,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -46.60582,
-            -11.8464
+            -47.48208,
+            -12.64076
           ]
         },
         "properties": {
-          "latitude": -11.8464,
-          "longitude": -46.60582,
-          "municipio": "NOVO JARDIM",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.72464,
-            -12.38346
-          ]
-        },
-        "properties": {
-          "latitude": -12.38346,
-          "longitude": -46.72464,
-          "municipio": "TAGUATINGA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44535,
-            -12.7716
-          ]
-        },
-        "properties": {
-          "latitude": -12.7716,
-          "longitude": -47.44535,
+          "latitude": -12.64076,
+          "longitude": -47.48208,
           "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3548,16 +2648,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.47974,
-            -12.63625
+            -47.47581,
+            -12.63697
           ]
         },
         "properties": {
-          "latitude": -12.63625,
-          "longitude": -47.47974,
+          "latitude": -12.63697,
+          "longitude": -47.47581,
           "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3566,16 +2666,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.10115,
-            -13.13378
+            -47.3425,
+            -10.26354
           ]
         },
         "properties": {
-          "latitude": -13.13378,
-          "longitude": -47.10115,
-          "municipio": "ARRAIAS",
+          "latitude": -10.26354,
+          "longitude": -47.3425,
+          "municipio": "NOVO ACORDO",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3584,16 +2684,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -46.65598,
-            -12.52886
+            -47.47632,
+            -12.63173
           ]
         },
         "properties": {
-          "latitude": -12.52886,
-          "longitude": -46.65598,
-          "municipio": "TAGUATINGA",
+          "latitude": -12.63173,
+          "longitude": -47.47632,
+          "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3602,16 +2702,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -46.72406,
-            -12.38694
+            -47.92467,
+            -12.57601
           ]
         },
         "properties": {
-          "latitude": -12.38694,
-          "longitude": -46.72406,
-          "municipio": "TAGUATINGA",
+          "latitude": -12.57601,
+          "longitude": -47.92467,
+          "municipio": "PARANÃ",
           "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "data_hora_gmt": "2026-12-11 04:04:00",
           "bioma": "Cerrado"
         }
       },
@@ -3620,16 +2720,70 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.57444,
-            -11.55808
+            -47.44505,
+            -12.77111
           ]
         },
         "properties": {
-          "latitude": -11.55808,
-          "longitude": -47.57444,
+          "latitude": -12.77111,
+          "longitude": -47.44505,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.48257,
+            -12.63548
+          ]
+        },
+        "properties": {
+          "latitude": -12.63548,
+          "longitude": -47.48257,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-11 04:04:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.92657,
+            -10.25254
+          ]
+        },
+        "properties": {
+          "latitude": -10.25254,
+          "longitude": -48.92657,
+          "municipio": "PARAÍSO DO TOCANTINS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.82948,
+            -12.0309
+          ]
+        },
+        "properties": {
+          "latitude": -12.0309,
+          "longitude": -47.82948,
           "municipio": "NATIVIDADE",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -3638,952 +2792,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.9241,
-            -12.58332
+            -47.99635,
+            -12.21636
           ]
         },
         "properties": {
-          "latitude": -12.58332,
-          "longitude": -47.9241,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.20417,
-            -12.67375
-          ]
-        },
-        "properties": {
-          "latitude": -12.67375,
-          "longitude": -48.20417,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.97742,
-            -11.57617
-          ]
-        },
-        "properties": {
-          "latitude": -11.57617,
-          "longitude": -46.97742,
-          "municipio": "DIANÓPOLIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.87883,
-            -12.97241
-          ]
-        },
-        "properties": {
-          "latitude": -12.97241,
-          "longitude": -46.87883,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.60759,
-            -11.83585
-          ]
-        },
-        "properties": {
-          "latitude": -11.83585,
-          "longitude": -46.60759,
-          "municipio": "NOVO JARDIM",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.57387,
-            -11.56149
-          ]
-        },
-        "properties": {
-          "latitude": -11.56149,
-          "longitude": -47.57387,
-          "municipio": "NATIVIDADE",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.42321,
-            -11.70249
-          ]
-        },
-        "properties": {
-          "latitude": -11.70249,
-          "longitude": -47.42321,
-          "municipio": "ALMAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.07826,
-            -12.63854
-          ]
-        },
-        "properties": {
-          "latitude": -12.63854,
-          "longitude": -49.07826,
-          "municipio": "ALVORADA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.81854,
-            -12.54107
-          ]
-        },
-        "properties": {
-          "latitude": -12.54107,
-          "longitude": -46.81854,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.31673,
-            -12.82835
-          ]
-        },
-        "properties": {
-          "latitude": -12.82835,
-          "longitude": -46.31673,
-          "municipio": "LAVANDEIRA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44423,
-            -12.77838
-          ]
-        },
-        "properties": {
-          "latitude": -12.77838,
-          "longitude": -47.44423,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.87825,
-            -12.97585
-          ]
-        },
-        "properties": {
-          "latitude": -12.97585,
-          "longitude": -46.87825,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.47547,
-            -12.63905
-          ]
-        },
-        "properties": {
-          "latitude": -12.63905,
-          "longitude": -47.47547,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.81467,
-            -12.54044
-          ]
-        },
-        "properties": {
-          "latitude": -12.54044,
-          "longitude": -46.81467,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.65992,
-            -12.5295
-          ]
-        },
-        "properties": {
-          "latitude": -12.5295,
-          "longitude": -46.65992,
-          "municipio": "TAGUATINGA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.20365,
-            -12.67708
-          ]
-        },
-        "properties": {
-          "latitude": -12.67708,
-          "longitude": -48.20365,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.88269,
-            -12.97302
-          ]
-        },
-        "properties": {
-          "latitude": -12.97302,
-          "longitude": -46.88269,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.15829,
-            -11.99336
-          ]
-        },
-        "properties": {
-          "latitude": -11.99336,
-          "longitude": -47.15829,
-          "municipio": "CONCEIÇÃO DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.65932,
-            -12.53299
-          ]
-        },
-        "properties": {
-          "latitude": -12.53299,
-          "longitude": -46.65932,
-          "municipio": "TAGUATINGA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.47918,
-            -12.63964
-          ]
-        },
-        "properties": {
-          "latitude": -12.63964,
-          "longitude": -47.47918,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.8821,
-            -12.97647
-          ]
-        },
-        "properties": {
-          "latitude": -12.97647,
-          "longitude": -46.8821,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.60636,
-            -11.84688
-          ]
-        },
-        "properties": {
-          "latitude": -11.84688,
-          "longitude": -46.60636,
-          "municipio": "NOVO JARDIM",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.0413,
-            -11.60343
-          ]
-        },
-        "properties": {
-          "latitude": -11.60343,
-          "longitude": -48.0413,
-          "municipio": "CHAPADA DA NATIVIDADE",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.34018,
-            -12.75979
-          ]
-        },
-        "properties": {
-          "latitude": -12.75979,
-          "longitude": -46.34018,
-          "municipio": "LAVANDEIRA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.59619,
-            -12.00171
-          ]
-        },
-        "properties": {
-          "latitude": -12.00171,
-          "longitude": -48.59619,
-          "municipio": "PEIXE",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.01685,
-            -11.84092
-          ]
-        },
-        "properties": {
-          "latitude": -11.84092,
-          "longitude": -48.01685,
-          "municipio": "SÃO VALÉRIO",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.81079,
-            -12.53981
-          ]
-        },
-        "properties": {
-          "latitude": -12.53981,
-          "longitude": -46.81079,
-          "municipio": "ARRAIAS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.40792,
-            -12.47115
-          ]
-        },
-        "properties": {
-          "latitude": -12.47115,
-          "longitude": -47.40792,
-          "municipio": "PARANÃ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.48922,
-            -11.99788
-          ]
-        },
-        "properties": {
-          "latitude": -11.99788,
-          "longitude": -46.48922,
-          "municipio": "PONTE ALTA DO BOM JESUS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:56:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64121,
-            -9.60646
-          ]
-        },
-        "properties": {
-          "latitude": -9.60646,
-          "longitude": -46.64121,
-          "municipio": "LIZARDA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64666,
-            -9.59996
-          ]
-        },
-        "properties": {
-          "latitude": -9.59996,
-          "longitude": -46.64666,
-          "municipio": "LIZARDA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.13547,
-            -9.96079
-          ]
-        },
-        "properties": {
-          "latitude": -9.96079,
-          "longitude": -49.13547,
-          "municipio": "DIVINÓPOLIS DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64248,
-            -9.59927
-          ]
-        },
-        "properties": {
-          "latitude": -9.59927,
-          "longitude": -46.64248,
-          "municipio": "LIZARDA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.06924,
-            -10.95613
-          ]
-        },
-        "properties": {
-          "latitude": -10.95613,
-          "longitude": -48.06924,
-          "municipio": "MONTE DO CARMO",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.41453,
-            -5.34188
-          ]
-        },
-        "properties": {
-          "latitude": -5.34188,
-          "longitude": -48.41453,
-          "municipio": "ARAGUATINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.16209,
-            -6.26183
-          ]
-        },
-        "properties": {
-          "latitude": -6.26183,
-          "longitude": -48.16209,
-          "municipio": "ANANÁS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.46231,
-            -6.3532
-          ]
-        },
-        "properties": {
-          "latitude": -6.3532,
-          "longitude": -47.46231,
-          "municipio": "TOCANTINÓPOLIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.45856,
-            -5.29007
-          ]
-        },
-        "properties": {
-          "latitude": -5.29007,
-          "longitude": -48.45856,
-          "municipio": "ESPERANTINA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.06762,
-            -11.07398
-          ]
-        },
-        "properties": {
-          "latitude": -11.07398,
-          "longitude": -47.06762,
-          "municipio": "PONTE ALTA DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.49886,
-            -5.91726
-          ]
-        },
-        "properties": {
-          "latitude": -5.91726,
-          "longitude": -47.49886,
-          "municipio": "MAURILÂNDIA DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44304,
-            -6.28199
-          ]
-        },
-        "properties": {
-          "latitude": -6.28199,
-          "longitude": -47.44304,
-          "municipio": "TOCANTINÓPOLIS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.19178,
-            -11.14305
-          ]
-        },
-        "properties": {
-          "latitude": -11.14305,
-          "longitude": -49.19178,
-          "municipio": "CRIXÁS DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64184,
-            -9.60287
-          ]
-        },
-        "properties": {
-          "latitude": -9.60287,
-          "longitude": -46.64184,
-          "municipio": "LIZARDA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.69767,
-            -6.36592
-          ]
-        },
-        "properties": {
-          "latitude": -6.36592,
-          "longitude": -47.69767,
-          "municipio": "NAZARÉ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.49414,
-            -10.44972
-          ]
-        },
-        "properties": {
-          "latitude": -10.44972,
-          "longitude": -49.49414,
-          "municipio": "PIUM",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.4107,
-            -5.34128
-          ]
-        },
-        "properties": {
-          "latitude": -5.34128,
-          "longitude": -48.4107,
-          "municipio": "ARAGUATINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.13598,
-            -9.95747
-          ]
-        },
-        "properties": {
-          "latitude": -9.95747,
-          "longitude": -49.13598,
-          "municipio": "DIVINÓPOLIS DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.76966,
-            -10.20664
-          ]
-        },
-        "properties": {
-          "latitude": -10.20664,
-          "longitude": -49.76966,
-          "municipio": "PIUM",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.7766,
-            -6.5229
-          ]
-        },
-        "properties": {
-          "latitude": -6.5229,
-          "longitude": -47.7766,
-          "municipio": "SANTA TEREZINHA DO TOCANTINS",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.69705,
-            -6.36946
-          ]
-        },
-        "properties": {
-          "latitude": -6.36946,
-          "longitude": -47.69705,
-          "municipio": "NAZARÉ",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64603,
-            -9.60355
-          ]
-        },
-        "properties": {
-          "latitude": -9.60355,
-          "longitude": -46.64603,
-          "municipio": "LIZARDA",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.64662,
-            -11.37373
-          ]
-        },
-        "properties": {
-          "latitude": -11.37373,
-          "longitude": -47.64662,
-          "municipio": "CHAPADA DA NATIVIDADE",
-          "satelite": "NOAA-20",
-          "data_hora_gmt": "2026-12-10 16:58:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.84425,
-            -12.88697
-          ]
-        },
-        "properties": {
-          "latitude": -12.88697,
-          "longitude": -47.84425,
+          "latitude": -12.21636,
+          "longitude": -47.99635,
           "municipio": "PARANÃ",
           "satelite": "NOAA-21",
-          "data_hora_gmt": "2026-12-10 17:41:00",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4592,88 +2810,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.16424,
-            -12.71929
+            -47.47677,
+            -12.63853
           ]
         },
         "properties": {
-          "latitude": -12.71929,
-          "longitude": -47.16424,
-          "municipio": "ARRAIAS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.33836,
-            -12.43221
-          ]
-        },
-        "properties": {
-          "latitude": -12.43221,
-          "longitude": -48.33836,
-          "municipio": "SÃO SALVADOR DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.99973,
-            -11.59196
-          ]
-        },
-        "properties": {
-          "latitude": -11.59196,
-          "longitude": -48.99973,
-          "municipio": "DUERÉ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.06982,
-            -11.08084
-          ]
-        },
-        "properties": {
-          "latitude": -11.08084,
-          "longitude": -47.06982,
-          "municipio": "PONTE ALTA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.47888,
-            -12.63468
-          ]
-        },
-        "properties": {
-          "latitude": -12.63468,
-          "longitude": -47.47888,
+          "latitude": -12.63853,
+          "longitude": -47.47677,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4682,52 +2828,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -46.45345,
-            -11.97174
+            -48.59465,
+            -12.00199
           ]
         },
         "properties": {
-          "latitude": -11.97174,
-          "longitude": -46.45345,
-          "municipio": "PONTE ALTA DO BOM JESUS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.45498,
-            -12.77878
-          ]
-        },
-        "properties": {
-          "latitude": -12.77878,
-          "longitude": -47.45498,
-          "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.60221,
-            -12.00735
-          ]
-        },
-        "properties": {
-          "latitude": -12.00735,
-          "longitude": -48.60221,
+          "latitude": -12.00199,
+          "longitude": -48.59465,
           "municipio": "PEIXE",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4736,70 +2846,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -46.64781,
-            -9.59857
+            -47.4762,
+            -12.63449
           ]
         },
         "properties": {
-          "latitude": -9.59857,
-          "longitude": -46.64781,
-          "municipio": "LIZARDA",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.87884,
-            -12.97423
-          ]
-        },
-        "properties": {
-          "latitude": -12.97423,
-          "longitude": -46.87884,
-          "municipio": "ARRAIAS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -49.01071,
-            -11.59345
-          ]
-        },
-        "properties": {
-          "latitude": -11.59345,
-          "longitude": -49.01071,
-          "municipio": "GURUPI",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.84529,
-            -12.92624
-          ]
-        },
-        "properties": {
-          "latitude": -12.92624,
-          "longitude": -47.84529,
+          "latitude": -12.63449,
+          "longitude": -47.4762,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4808,34 +2864,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -48.5916,
-            -12.00589
+            -47.92635,
+            -12.57778
           ]
         },
         "properties": {
-          "latitude": -12.00589,
-          "longitude": -48.5916,
-          "municipio": "PEIXE",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.47755,
-            -12.64374
-          ]
-        },
-        "properties": {
-          "latitude": -12.64374,
-          "longitude": -47.47755,
+          "latitude": -12.57778,
+          "longitude": -47.92635,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4844,34 +2882,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -49.39183,
-            -10.51797
+            -47.47372,
+            -12.64305
           ]
         },
         "properties": {
-          "latitude": -10.51797,
-          "longitude": -49.39183,
-          "municipio": "CRISTALÂNDIA",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.48712,
-            -12.64511
-          ]
-        },
-        "properties": {
-          "latitude": -12.64511,
-          "longitude": -47.48712,
+          "latitude": -12.64305,
+          "longitude": -47.47372,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4880,16 +2900,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.93117,
-            -12.57895
+            -47.47733,
+            -12.64256
           ]
         },
         "properties": {
-          "latitude": -12.57895,
-          "longitude": -47.93117,
+          "latitude": -12.64256,
+          "longitude": -47.47733,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4898,34 +2918,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.0608,
-            -11.07953
+            -48.19198,
+            -12.34492
           ]
         },
         "properties": {
-          "latitude": -11.07953,
-          "longitude": -47.0608,
-          "municipio": "PONTE ALTA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.92116,
-            -12.57755
-          ]
-        },
-        "properties": {
-          "latitude": -12.57755,
-          "longitude": -47.92116,
+          "latitude": -12.34492,
+          "longitude": -48.19198,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4934,16 +2936,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.17703,
-            -12.41604
+            -48.02443,
+            -10.52156
           ]
         },
         "properties": {
-          "latitude": -12.41604,
-          "longitude": -47.17703,
-          "municipio": "ARRAIAS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "latitude": -10.52156,
+          "longitude": -48.02443,
+          "municipio": "MONTE DO CARMO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4952,16 +2954,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -48.21047,
-            -12.68083
+            -47.44835,
+            -12.77079
           ]
         },
         "properties": {
-          "latitude": -12.68083,
-          "longitude": -48.21047,
+          "latitude": -12.77079,
+          "longitude": -47.44835,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4970,16 +2972,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -49.56934,
-            -11.06509
+            -47.82711,
+            -12.03091
           ]
         },
         "properties": {
-          "latitude": -11.06509,
-          "longitude": -49.56934,
-          "municipio": "SANTA RITA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "latitude": -12.03091,
+          "longitude": -47.82711,
+          "municipio": "NATIVIDADE",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -4988,34 +2990,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -49.24928,
-            -11.13341
+            -47.48037,
+            -12.63804
           ]
         },
         "properties": {
-          "latitude": -11.13341,
-          "longitude": -49.24928,
-          "municipio": "CRIXÁS DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.44539,
-            -12.77742
-          ]
-        },
-        "properties": {
-          "latitude": -12.77742,
-          "longitude": -47.44539,
+          "latitude": -12.63804,
+          "longitude": -47.48037,
           "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -5024,142 +3008,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.15489,
-            -12.71797
+            -48.74095,
+            -9.245
           ]
         },
         "properties": {
-          "latitude": -12.71797,
-          "longitude": -47.15489,
-          "municipio": "ARRAIAS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.84391,
-            -12.93547
-          ]
-        },
-        "properties": {
-          "latitude": -12.93547,
-          "longitude": -47.84391,
-          "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.61084,
-            -6.77455
-          ]
-        },
-        "properties": {
-          "latitude": -6.77455,
-          "longitude": -47.61084,
-          "municipio": "DARCINÓPOLIS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.64648,
-            -9.60733
-          ]
-        },
-        "properties": {
-          "latitude": -9.60733,
-          "longitude": -46.64648,
-          "municipio": "LIZARDA",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.20008,
-            -12.6794
-          ]
-        },
-        "properties": {
-          "latitude": -12.6794,
-          "longitude": -48.20008,
-          "municipio": "PARANÃ",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -46.65932,
-            -12.53476
-          ]
-        },
-        "properties": {
-          "latitude": -12.53476,
-          "longitude": -46.65932,
-          "municipio": "TAGUATINGA",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:04:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.59221,
-            -5.94869
-          ]
-        },
-        "properties": {
-          "latitude": -5.94869,
-          "longitude": -47.59221,
-          "municipio": "MAURILÂNDIA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.97954,
-            -5.68073
-          ]
-        },
-        "properties": {
-          "latitude": -5.68073,
-          "longitude": -47.97954,
-          "municipio": "ARAGUATINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
+          "latitude": -9.245,
+          "longitude": -48.74095,
+          "municipio": "MIRANORTE",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Amazônia"
         }
       },
@@ -5168,124 +3026,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -48.08974,
-            -6.13231
+            -48.73678,
+            -9.24562
           ]
         },
         "properties": {
-          "latitude": -6.13231,
-          "longitude": -48.08974,
-          "municipio": "ANANÁS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.89524,
-            -6.56529
-          ]
-        },
-        "properties": {
-          "latitude": -6.56529,
-          "longitude": -47.89524,
-          "municipio": "DARCINÓPOLIS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.46261,
-            -6.35292
-          ]
-        },
-        "properties": {
-          "latitude": -6.35292,
-          "longitude": -47.46261,
-          "municipio": "TOCANTINÓPOLIS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.88636,
-            -6.564
-          ]
-        },
-        "properties": {
-          "latitude": -6.564,
-          "longitude": -47.88636,
-          "municipio": "DARCINÓPOLIS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.77542,
-            -6.52087
-          ]
-        },
-        "properties": {
-          "latitude": -6.52087,
-          "longitude": -47.77542,
-          "municipio": "SANTA TEREZINHA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.50451,
-            -5.9155
-          ]
-        },
-        "properties": {
-          "latitude": -5.9155,
-          "longitude": -47.50451,
-          "municipio": "MAURILÂNDIA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Cerrado"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -48.18382,
-            -5.54393
-          ]
-        },
-        "properties": {
-          "latitude": -5.54393,
-          "longitude": -48.18382,
-          "municipio": "ARAGUATINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
+          "latitude": -9.24562,
+          "longitude": -48.73678,
+          "municipio": "MIRANORTE",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Amazônia"
         }
       },
@@ -5294,16 +3044,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.50843,
-            -5.88925
+            -47.43186,
+            -9.45877
           ]
         },
         "properties": {
-          "latitude": -5.88925,
-          "longitude": -47.50843,
-          "municipio": "MAURILÂNDIA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
+          "latitude": -9.45877,
+          "longitude": -47.43186,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -5312,34 +3062,16 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -48.26498,
-            -6.26776
+            -48.0429,
+            -11.60081
           ]
         },
         "properties": {
-          "latitude": -6.26776,
-          "longitude": -48.26498,
-          "municipio": "ANANÁS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
-          "bioma": "Amazônia"
-        }
-      },
-      {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -47.49968,
-            -5.88796
-          ]
-        },
-        "properties": {
-          "latitude": -5.88796,
-          "longitude": -47.49968,
-          "municipio": "MAURILÂNDIA DO TOCANTINS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
+          "latitude": -11.60081,
+          "longitude": -48.0429,
+          "municipio": "CHAPADA DA NATIVIDADE",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       },
@@ -5348,16 +3080,178 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            -47.81496,
-            -6.23786
+            -47.44476,
+            -12.77127
           ]
         },
         "properties": {
-          "latitude": -6.23786,
-          "longitude": -47.81496,
-          "municipio": "LUZINÓPOLIS",
-          "satelite": "AQUA_M-T",
-          "data_hora_gmt": "2026-12-10 19:06:00",
+          "latitude": -12.77127,
+          "longitude": -47.44476,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.92133,
+            -12.57846
+          ]
+        },
+        "properties": {
+          "latitude": -12.57846,
+          "longitude": -47.92133,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.34102,
+            -10.26539
+          ]
+        },
+        "properties": {
+          "latitude": -10.26539,
+          "longitude": -47.34102,
+          "municipio": "NOVO ACORDO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.43127,
+            -9.4549
+          ]
+        },
+        "properties": {
+          "latitude": -9.4549,
+          "longitude": -47.43127,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.9951,
+            -12.21936
+          ]
+        },
+        "properties": {
+          "latitude": -12.21936,
+          "longitude": -47.9951,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.48093,
+            -12.64208
+          ]
+        },
+        "properties": {
+          "latitude": -12.64208,
+          "longitude": -47.48093,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.47981,
+            -12.63401
+          ]
+        },
+        "properties": {
+          "latitude": -12.63401,
+          "longitude": -47.47981,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.88713,
+            -6.56209
+          ]
+        },
+        "properties": {
+          "latitude": -6.56209,
+          "longitude": -47.88713,
+          "municipio": "DARCINÓPOLIS",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.43072,
+            -9.45103
+          ]
+        },
+        "properties": {
+          "latitude": -9.45103,
+          "longitude": -47.43072,
+          "municipio": "RIO SONO",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.99692,
+            -12.22024
+          ]
+        },
+        "properties": {
+          "latitude": -12.22024,
+          "longitude": -47.99692,
+          "municipio": "PARANÃ",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-11 04:46:00",
           "bioma": "Cerrado"
         }
       }
@@ -5420,499 +3314,36 @@
     "mes_final": 11,
     "periodo": "Janeiro a novembro de 2026",
     "area_queimada_ha": 1734003.93,
-    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/907d04e874a9b01271d8e61c52ec7aa6-fdd4be69640c0a480e8eff5269ab5410/tiles/{z}/{x}/{y}",
+    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/907d04e874a9b01271d8e61c52ec7aa6-3ab18a1299f80daf35bf444bebff2963/tiles/{z}/{x}/{y}",
     "raster_status": "ok",
     "unidade": "ha",
     "natureza": "Cicatrizes de área queimada mapeadas pelo Monitor do Fogo."
   },
   "chuva_observada": {
-    "status": "ok",
+    "status": "sem_dado",
     "periodo": "ultimas 24h",
-    "fonte": "CEMADEN",
-    "atualizadoEm": "2026-12-10T23:01:32.198Z",
-    "maiorAcumulado": 50.2,
-    "estacaoMaiorAcumulado": "G2-170390901A",
-    "municipioMaiorAcumulado": "CASEARA",
-    "estacoesCadastradas": 228,
-    "estacoesConsultadas": 53,
-    "estacoesComLeitura": 33,
-    "acima10": 2,
-    "acima30": 2,
-    "acima50": 1,
+    "fonte": "CEMADEN / INMET / ANA / SEMARH",
+    "atualizadoEm": "2026-12-11T12:07:14.892Z",
+    "maiorAcumulado": null,
+    "estacaoMaiorAcumulado": null,
+    "municipioMaiorAcumulado": null,
+    "estacoesCadastradas": 195,
+    "estacoesConsultadas": 20,
+    "estacoesComLeitura": 0,
+    "acima10": 0,
+    "acima30": 0,
+    "acima50": 0,
     "fontes": {
       "CEMADEN": {
         "source": "CEMADEN",
-        "status": "ready",
-        "label": "Operando",
-        "observacao": "Fonte operacional principal para chuva observada 24h.",
-        "estacoesCadastradas": 33,
-        "estacoesConsultadas": 33,
-        "estacoesComLeitura": 33,
-        "atualizadoEm": "2026-12-10 23:00:45 UTC",
-        "estacoes": [
-          {
-            "id": "CEMADEN-170730601A",
-            "codigo": "170730601A",
-            "nome": "Dona Constanci",
-            "municipio": "DUERÉ",
-            "fonte": "CEMADEN",
-            "latitude": -11.34296,
-            "longitude": -49.26664,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170740501A",
-            "codigo": "170740501A",
-            "nome": "Prefeitura Municipal",
-            "municipio": "ESPERANTINA",
-            "fonte": "CEMADEN",
-            "latitude": -5.36527,
-            "longitude": -48.539,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171660401A",
-            "codigo": "171660401A",
-            "nome": "Centro",
-            "municipio": "PEIXE",
-            "fonte": "CEMADEN",
-            "latitude": -12.035,
-            "longitude": -48.539,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171830301A",
-            "codigo": "171830301A",
-            "nome": "Prefeitura Municipal",
-            "municipio": "PRAIA NORTE",
-            "fonte": "CEMADEN",
-            "latitude": -5.3956,
-            "longitude": -47.8114,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-172030901A",
-            "codigo": "172030901A",
-            "nome": "Portal da Alvorada",
-            "municipio": "SÃO SEBASTIÃO DO TOCANTINS",
-            "fonte": "CEMADEN",
-            "latitude": -5.25903,
-            "longitude": -48.20147,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170210901A",
-            "codigo": "170210901A",
-            "nome": "Pedra Alta",
-            "municipio": "ARAGUAÍNA",
-            "fonte": "CEMADEN",
-            "latitude": -7.18755,
-            "longitude": -48.23527,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170210902A",
-            "codigo": "170210902A",
-            "nome": "Setor Maracanã",
-            "municipio": "ARAGUAÍNA",
-            "fonte": "CEMADEN",
-            "latitude": -7.15587,
-            "longitude": -48.1888,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170210903A",
-            "codigo": "170210903A",
-            "nome": "São João",
-            "municipio": "ARAGUAÍNA",
-            "fonte": "CEMADEN",
-            "latitude": -7.19408,
-            "longitude": -48.19586,
-            "chuva24h": 4.35,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170210904A",
-            "codigo": "170210904A",
-            "nome": "Aeroporto",
-            "municipio": "ARAGUAÍNA",
-            "fonte": "CEMADEN",
-            "latitude": -7.22806,
-            "longitude": -48.24461,
-            "chuva24h": 9.73,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170820501A",
-            "codigo": "170820501A",
-            "nome": "Centro",
-            "municipio": "FORMOSO DO ARAGUAIA",
-            "fonte": "CEMADEN",
-            "latitude": -11.8055,
-            "longitude": -49.5275,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170900501A",
-            "codigo": "170900501A",
-            "nome": "Belmiro",
-            "municipio": "GOIATINS",
-            "fonte": "CEMADEN",
-            "latitude": -7.71295,
-            "longitude": -47.3093,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-172210701A",
-            "codigo": "172210701A",
-            "nome": "Centro",
-            "municipio": "XAMBIOÁ",
-            "fonte": "CEMADEN",
-            "latitude": -6.41126,
-            "longitude": -48.53374,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171820401A",
-            "codigo": "171820401A",
-            "nome": "Aeroporto",
-            "municipio": "PORTO NACIONAL",
-            "fonte": "CEMADEN",
-            "latitude": -10.71611,
-            "longitude": -48.39972,
-            "chuva24h": 1.6,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170100201A",
-            "codigo": "170100201A",
-            "nome": "G2-170100201A",
-            "municipio": "ANANÁS",
-            "fonte": "CEMADEN",
-            "latitude": -6.36614,
-            "longitude": -48.07425,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170100202A",
-            "codigo": "170100202A",
-            "nome": "G2-170100202A",
-            "municipio": "ANANÁS",
-            "fonte": "CEMADEN",
-            "latitude": -6.38166,
-            "longitude": -48.06247,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170255402A",
-            "codigo": "170255402A",
-            "nome": "G2-170255402A",
-            "municipio": "AUGUSTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -5.464,
-            "longitude": -47.8968,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170255401A",
-            "codigo": "170255401A",
-            "nome": "G2-170255401A",
-            "municipio": "AUGUSTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -5.47538,
-            "longitude": -47.8894,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170255403A",
-            "codigo": "170255403A",
-            "nome": "G2-170255403A",
-            "municipio": "AUGUSTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -5.43003,
-            "longitude": -47.85794,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170389102A",
-            "codigo": "170389102A",
-            "nome": "G2-170389102A",
-            "municipio": "CARRASCO BONITO",
-            "fonte": "CEMADEN",
-            "latitude": -5.31875,
-            "longitude": -48.03931,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170389101A",
-            "codigo": "170389101A",
-            "nome": "G2-170389101A",
-            "municipio": "CARRASCO BONITO",
-            "fonte": "CEMADEN",
-            "latitude": -5.32428,
-            "longitude": -48.03409,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "fraca",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170390902A",
-            "codigo": "170390902A",
-            "nome": "G2-170390902A",
-            "municipio": "CASEARA",
-            "fonte": "CEMADEN",
-            "latitude": -9.27346,
-            "longitude": -49.95341,
-            "chuva24h": 40.6,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "forte",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-170390901A",
-            "codigo": "170390901A",
-            "nome": "G2-170390901A",
-            "municipio": "CASEARA",
-            "fonte": "CEMADEN",
-            "latitude": -9.28222,
-            "longitude": -49.95326,
-            "chuva24h": 50.2,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "intensa",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171070602A",
-            "codigo": "171070602A",
-            "nome": "G2-171070602A",
-            "municipio": "ITAGUATINS",
-            "fonte": "CEMADEN",
-            "latitude": -5.7713,
-            "longitude": -47.48039,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171070601A",
-            "codigo": "171070601A",
-            "nome": "G2-171070601A",
-            "municipio": "ITAGUATINS",
-            "fonte": "CEMADEN",
-            "latitude": -5.77459,
-            "longitude": -47.47793,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171190202A",
-            "codigo": "171190202A",
-            "nome": "G2-171190202A",
-            "municipio": "LAGOA DA CONFUSÃO",
-            "fonte": "CEMADEN",
-            "latitude": -10.79377,
-            "longitude": -49.62398,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171190201A",
-            "codigo": "171190201A",
-            "nome": "G2-171190201A",
-            "municipio": "LAGOA DA CONFUSÃO",
-            "fonte": "CEMADEN",
-            "latitude": -10.78287,
-            "longitude": -49.61681,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171620801A",
-            "codigo": "171620801A",
-            "nome": "G2-171620801A",
-            "municipio": "PARANÃ",
-            "fonte": "CEMADEN",
-            "latitude": -12.61455,
-            "longitude": -47.88209,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171620803A",
-            "codigo": "171620803A",
-            "nome": "G2-171620803A",
-            "municipio": "PARANÃ",
-            "fonte": "CEMADEN",
-            "latitude": -12.62006,
-            "longitude": -47.86848,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171750301A",
-            "codigo": "171750301A",
-            "nome": "G2-171750301A",
-            "municipio": "PIUM",
-            "fonte": "CEMADEN",
-            "latitude": -10.44846,
-            "longitude": -49.16758,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-171750302A",
-            "codigo": "171750302A",
-            "nome": "G2-171750302A",
-            "municipio": "PIUM",
-            "fonte": "CEMADEN",
-            "latitude": -10.44163,
-            "longitude": -49.181,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-172120802A",
-            "codigo": "172120802A",
-            "nome": "G2-172120802A",
-            "municipio": "TOCANTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -6.32722,
-            "longitude": -47.42812,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-172120801A",
-            "codigo": "172120801A",
-            "nome": "G2-172120801A",
-            "municipio": "TOCANTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -6.33796,
-            "longitude": -47.4185,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          },
-          {
-            "id": "CEMADEN-172120803A",
-            "codigo": "172120803A",
-            "nome": "G2-172120803A",
-            "municipio": "TOCANTINÓPOLIS",
-            "fonte": "CEMADEN",
-            "latitude": -6.31512,
-            "longitude": -47.42296,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-10 23:00:45 UTC",
-            "status": "sem_chuva",
-            "statusLeitura": "valida",
-            "observacao": "Acumulado 24h informado pelo CEMADEN."
-          }
-        ]
+        "status": "error",
+        "label": "Erro de consulta",
+        "observacao": "Falha ao consultar a fonte no workflow: fetch failed",
+        "estacoesCadastradas": 0,
+        "estacoesConsultadas": 0,
+        "estacoesComLeitura": 0,
+        "atualizadoEm": null,
+        "estacoes": []
       },
       "INMET": {
         "source": "INMET",
@@ -6241,7 +3672,7 @@
         "estacoesConsultadas": 0,
         "estacoesComLeitura": 0,
         "atualizadoEm": null,
-        "ultimaTentativa": "2026-12-10T23:01:32.198Z",
+        "ultimaTentativa": "2026-12-11T12:07:14.892Z",
         "estacoes": [],
         "todasEstacoes": [
           {
@@ -8883,44 +6314,46 @@
         "estacoes": []
       }
     },
-    "erros": {}
+    "erros": {
+      "CEMADEN": "fetch failed"
+    }
   },
   "qualidade_fontes": {
     "focos_calor_inpe": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:00:48.859Z",
-      "ultimoSucesso": "2026-12-10T23:00:51.107Z"
+      "ultimaTentativa": "2026-12-11T12:06:40.211Z",
+      "ultimoSucesso": "2026-12-11T12:06:42.304Z"
     },
     "alertas_cemaden": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:00:51.107Z",
-      "ultimoSucesso": "2026-12-10T23:00:52.941Z"
+      "ultimaTentativa": "2026-12-11T12:06:42.304Z",
+      "ultimoSucesso": "2026-12-11T12:06:43.584Z"
     },
     "avisos_inmet": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:00:52.941Z",
-      "ultimoSucesso": "2026-12-10T23:00:56.562Z"
+      "ultimaTentativa": "2026-12-11T12:06:43.584Z",
+      "ultimoSucesso": "2026-12-11T12:06:46.517Z"
     },
     "chuva_observada": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:00:56.562Z",
-      "ultimoSucesso": "2026-12-10T23:01:32.198Z"
+      "ultimaTentativa": "2026-12-11T12:06:46.517Z",
+      "ultimoSucesso": "2026-12-11T12:07:14.892Z"
     },
     "seca_iis3": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:01:36Z",
-      "ultimoSucesso": "2026-12-10T23:01:45Z"
+      "ultimaTentativa": "2026-12-11T12:07:19Z",
+      "ultimoSucesso": "2026-12-11T12:07:30Z"
     },
     "s2id": {
       "status": "erro",
-      "ultimaTentativa": "2026-12-10T23:01:32.198Z",
+      "ultimaTentativa": "2026-12-11T12:07:14.892Z",
       "ultimoSucesso": "2026-10-14T12:36:33.785Z",
       "erro": "Portal S2ID indisponível (HTTP 403)"
     },
     "area_queimada_mapbiomas": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-10T23:01:35.517Z",
-      "ultimoSucesso": "2026-12-10T23:01:36.510Z"
+      "ultimaTentativa": "2026-12-11T12:07:17.393Z",
+      "ultimoSucesso": "2026-12-11T12:07:19.447Z"
     }
   }
 }
