@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-25T06:22:17Z",
+  "atualizado_em": "2026-12-25T14:52:49.719Z",
   "resumo": {
     "alertas_cemaden_to": 0,
     "alertas_cemaden_to_nivel_maximo": "Sem alerta vigente",
     "estacoes_fluviometricas_ana": null,
-    "focos_calor_24h": 0,
+    "focos_calor_24h": 12,
     "area_queimada_ano_ha": 1734003.93,
-    "chuva_24h_mm": 4.8,
+    "chuva_24h_mm": 12.4,
     "estacoes_operando": 33,
     "avisos_inmet_to_hoje": 3,
     "avisos_inmet_to_futuro": 3,
@@ -324,7 +324,7 @@
     {
       "icon": "cloud-rain",
       "label": "Chuvas",
-      "description": "4,8 mm acumulados nas últimas 24h",
+      "description": "12,4 mm acumulados nas últimas 24h",
       "value": "Monitoramento"
     },
     {
@@ -336,8 +336,8 @@
     {
       "icon": "flame",
       "label": "Focos de calor",
-      "description": "0 focos registrados no arquivo diário do INPE",
-      "value": "Sem foco"
+      "description": "12 focos registrados no arquivo diário do INPE",
+      "value": "Ativo"
     },
     {
       "icon": "radio-tower",
@@ -1789,19 +1789,335 @@
   },
   "focos_calor": {
     "status": "ok",
-    "quantidade24h": 0,
-    "quantidadeMapa": 0,
+    "quantidade24h": 12,
+    "quantidadeMapa": 12,
     "periodo": "Arquivo diario INPE",
     "fonte": "INPE Queimadas",
-    "atualizadoEm": "2026-12-25T06:21:23.030Z",
+    "atualizadoEm": "2026-12-25T14:51:57.958Z",
     "referenciaArquivo": "20261225",
     "csv_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261225.csv",
     "observacao": "Dados filtrados para o Tocantins a partir do arquivo diario Brasil do INPE Queimadas.",
-    "pontos_24h": [],
-    "features": []
+    "pontos_24h": [
+      {
+        "latitude": -10.47799,
+        "longitude": -50.10591,
+        "municipio": "PIUM",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-25 03:44:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -11.0164,
+        "longitude": -49.36315,
+        "municipio": "SANTA RITA DO TOCANTINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.48939,
+        "longitude": -48.75317,
+        "municipio": "MIRANORTE",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.4765,
+        "longitude": -50.10574,
+        "municipio": "PIUM",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.47708,
+        "longitude": -50.1021,
+        "municipio": "PIUM",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.40578,
+        "longitude": -49.48455,
+        "municipio": "PIUM",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -5.2885,
+        "longitude": -47.99358,
+        "municipio": "CARRASCO BONITO",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -9.95782,
+        "longitude": -49.14066,
+        "municipio": "DIVINÓPOLIS DO TOCANTINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -11.01308,
+        "longitude": -49.3626,
+        "municipio": "SANTA RITA DO TOCANTINS",
+        "satelite": "NOAA-20",
+        "data_hora_gmt": "2026-12-25 04:40:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.47917,
+        "longitude": -50.10658,
+        "municipio": "PIUM",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-25 05:22:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.47974,
+        "longitude": -50.10179,
+        "municipio": "PIUM",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-25 05:22:00",
+        "bioma": "Cerrado"
+      },
+      {
+        "latitude": -10.47301,
+        "longitude": -50.10575,
+        "municipio": "PIUM",
+        "satelite": "NOAA-21",
+        "data_hora_gmt": "2026-12-25 05:22:00",
+        "bioma": "Cerrado"
+      }
+    ],
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.10591,
+            -10.47799
+          ]
+        },
+        "properties": {
+          "latitude": -10.47799,
+          "longitude": -50.10591,
+          "municipio": "PIUM",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-25 03:44:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -49.36315,
+            -11.0164
+          ]
+        },
+        "properties": {
+          "latitude": -11.0164,
+          "longitude": -49.36315,
+          "municipio": "SANTA RITA DO TOCANTINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -48.75317,
+            -9.48939
+          ]
+        },
+        "properties": {
+          "latitude": -9.48939,
+          "longitude": -48.75317,
+          "municipio": "MIRANORTE",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.10574,
+            -10.4765
+          ]
+        },
+        "properties": {
+          "latitude": -10.4765,
+          "longitude": -50.10574,
+          "municipio": "PIUM",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.1021,
+            -10.47708
+          ]
+        },
+        "properties": {
+          "latitude": -10.47708,
+          "longitude": -50.1021,
+          "municipio": "PIUM",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -49.48455,
+            -10.40578
+          ]
+        },
+        "properties": {
+          "latitude": -10.40578,
+          "longitude": -49.48455,
+          "municipio": "PIUM",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -47.99358,
+            -5.2885
+          ]
+        },
+        "properties": {
+          "latitude": -5.2885,
+          "longitude": -47.99358,
+          "municipio": "CARRASCO BONITO",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -49.14066,
+            -9.95782
+          ]
+        },
+        "properties": {
+          "latitude": -9.95782,
+          "longitude": -49.14066,
+          "municipio": "DIVINÓPOLIS DO TOCANTINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -49.3626,
+            -11.01308
+          ]
+        },
+        "properties": {
+          "latitude": -11.01308,
+          "longitude": -49.3626,
+          "municipio": "SANTA RITA DO TOCANTINS",
+          "satelite": "NOAA-20",
+          "data_hora_gmt": "2026-12-25 04:40:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.10658,
+            -10.47917
+          ]
+        },
+        "properties": {
+          "latitude": -10.47917,
+          "longitude": -50.10658,
+          "municipio": "PIUM",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-25 05:22:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.10179,
+            -10.47974
+          ]
+        },
+        "properties": {
+          "latitude": -10.47974,
+          "longitude": -50.10179,
+          "municipio": "PIUM",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-25 05:22:00",
+          "bioma": "Cerrado"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -50.10575,
+            -10.47301
+          ]
+        },
+        "properties": {
+          "latitude": -10.47301,
+          "longitude": -50.10575,
+          "municipio": "PIUM",
+          "satelite": "NOAA-21",
+          "data_hora_gmt": "2026-12-25 05:22:00",
+          "bioma": "Cerrado"
+        }
+      }
+    ]
   },
   "erros_atualizacao": {
-    "s2id": "Portal S2ID indisponível (HTTP 403)"
+    "avisos_inmet": "fetch failed",
+    "s2id": "Portal S2ID indisponível (HTTP 403)",
+    "seca_iis3": "Falha de conexão com a publicação CEMADEN"
   },
   "s2id": {
     "fonte": "S2ID / SEDEC-MIDR",
@@ -1857,7 +2173,7 @@
     "mes_final": 11,
     "periodo": "Janeiro a novembro de 2026",
     "area_queimada_ha": 1734003.93,
-    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/907d04e874a9b01271d8e61c52ec7aa6-1f76b358fbbfcc30d4556d56d07b9e60/tiles/{z}/{x}/{y}",
+    "raster_url": "https://earthengine.googleapis.com/v1alpha/projects/earthengine-legacy/maps/907d04e874a9b01271d8e61c52ec7aa6-d43278fef0171c5d64cc1fc818e5ddff/tiles/{z}/{x}/{y}",
     "raster_status": "ok",
     "unidade": "ha",
     "natureza": "Cicatrizes de área queimada mapeadas pelo Monitor do Fogo."
@@ -1866,14 +2182,14 @@
     "status": "ok",
     "periodo": "ultimas 24h",
     "fonte": "CEMADEN",
-    "atualizadoEm": "2026-12-25T06:22:02.801Z",
-    "maiorAcumulado": 4.8,
-    "estacaoMaiorAcumulado": "G2-170390901A",
-    "municipioMaiorAcumulado": "CASEARA",
-    "estacoesCadastradas": 53,
-    "estacoesConsultadas": 53,
+    "atualizadoEm": "2026-12-25T14:52:47.383Z",
+    "maiorAcumulado": 12.4,
+    "estacaoMaiorAcumulado": "Prefeitura Municipal",
+    "municipioMaiorAcumulado": "ESPERANTINA",
+    "estacoesCadastradas": 33,
+    "estacoesConsultadas": 33,
     "estacoesComLeitura": 33,
-    "acima10": 0,
+    "acima10": 1,
     "acima30": 0,
     "acima50": 0,
     "fontes": {
@@ -1885,7 +2201,7 @@
         "estacoesCadastradas": 33,
         "estacoesConsultadas": 33,
         "estacoesComLeitura": 33,
-        "atualizadoEm": "2026-12-25 06:20:44 UTC",
+        "atualizadoEm": "2026-12-25 14:50:43 UTC",
         "estacoes": [
           {
             "id": "CEMADEN-170730601A",
@@ -1895,9 +2211,9 @@
             "fonte": "CEMADEN",
             "latitude": -11.34296,
             "longitude": -49.26664,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
-            "status": "fraca",
+            "chuva24h": 0,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
+            "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1909,9 +2225,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.36527,
             "longitude": -48.539,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 12.4,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
+            "status": "moderada",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1924,7 +2240,7 @@
             "latitude": -12.035,
             "longitude": -48.539,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1938,7 +2254,7 @@
             "latitude": -5.3956,
             "longitude": -47.8114,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1951,9 +2267,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.25903,
             "longitude": -48.20147,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 5.8,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -1966,7 +2282,7 @@
             "latitude": -7.18755,
             "longitude": -48.23527,
             "chuva24h": 0.39,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1979,8 +2295,8 @@
             "fonte": "CEMADEN",
             "latitude": -7.15587,
             "longitude": -48.1888,
-            "chuva24h": 1.41,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "chuva24h": 1.61,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -1994,7 +2310,7 @@
             "latitude": -7.19408,
             "longitude": -48.19586,
             "chuva24h": 2.57,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2008,7 +2324,7 @@
             "latitude": -7.22806,
             "longitude": -48.24461,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2022,7 +2338,7 @@
             "latitude": -11.8055,
             "longitude": -49.5275,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2035,8 +2351,8 @@
             "fonte": "CEMADEN",
             "latitude": -7.71295,
             "longitude": -47.3093,
-            "chuva24h": 0.4,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "chuva24h": 0.2,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2050,7 +2366,7 @@
             "latitude": -6.41126,
             "longitude": -48.53374,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2064,7 +2380,7 @@
             "latitude": -10.71611,
             "longitude": -48.39972,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2078,7 +2394,7 @@
             "latitude": -6.36614,
             "longitude": -48.07425,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2092,7 +2408,7 @@
             "latitude": -6.38166,
             "longitude": -48.06247,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2106,7 +2422,7 @@
             "latitude": -5.464,
             "longitude": -47.8968,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2120,7 +2436,7 @@
             "latitude": -5.47538,
             "longitude": -47.8894,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2134,7 +2450,7 @@
             "latitude": -5.43003,
             "longitude": -47.85794,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2147,9 +2463,9 @@
             "fonte": "CEMADEN",
             "latitude": -5.31875,
             "longitude": -48.03931,
-            "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
-            "status": "sem_chuva",
+            "chuva24h": 0.2,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
+            "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2162,7 +2478,7 @@
             "latitude": -5.32428,
             "longitude": -48.03409,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2175,8 +2491,8 @@
             "fonte": "CEMADEN",
             "latitude": -9.27346,
             "longitude": -49.95341,
-            "chuva24h": 2.4,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "chuva24h": 2.6,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2190,7 +2506,7 @@
             "latitude": -9.28222,
             "longitude": -49.95326,
             "chuva24h": 4.8,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "fraca",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2204,7 +2520,7 @@
             "latitude": -5.7713,
             "longitude": -47.48039,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2218,7 +2534,7 @@
             "latitude": -5.77459,
             "longitude": -47.47793,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2232,7 +2548,7 @@
             "latitude": -10.79377,
             "longitude": -49.62398,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2245,9 +2561,9 @@
             "fonte": "CEMADEN",
             "latitude": -10.78287,
             "longitude": -49.61681,
-            "chuva24h": 0.2,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
-            "status": "fraca",
+            "chuva24h": 0,
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
+            "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
           },
@@ -2260,7 +2576,7 @@
             "latitude": -12.61455,
             "longitude": -47.88209,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2274,7 +2590,7 @@
             "latitude": -12.62006,
             "longitude": -47.86848,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2288,7 +2604,7 @@
             "latitude": -10.44846,
             "longitude": -49.16758,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2302,7 +2618,7 @@
             "latitude": -10.44163,
             "longitude": -49.181,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2316,7 +2632,7 @@
             "latitude": -6.32722,
             "longitude": -47.42812,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2330,7 +2646,7 @@
             "latitude": -6.33796,
             "longitude": -47.4185,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2344,7 +2660,7 @@
             "latitude": -6.31512,
             "longitude": -47.42296,
             "chuva24h": 0,
-            "atualizadoEm": "2026-12-25 06:20:44 UTC",
+            "atualizadoEm": "2026-12-25 14:50:43 UTC",
             "status": "sem_chuva",
             "statusLeitura": "valida",
             "observacao": "Acumulado 24h informado pelo CEMADEN."
@@ -2353,327 +2669,20 @@
       },
       "INMET": {
         "source": "INMET",
-        "status": "catalog",
-        "label": "Sem leitura valida",
-        "observacao": "Chave/token INMET recusado pela API.",
-        "modoConsulta": "autenticada",
-        "erroAutenticacao": "Chave/token INMET recusado pela API.",
-        "estacoesCadastradas": 20,
-        "estacoesConsultadas": 20,
+        "status": "error",
+        "label": "Erro de consulta",
+        "observacao": "Falha ao consultar a fonte no workflow: fetch failed",
+        "estacoesCadastradas": 0,
+        "estacoesConsultadas": 0,
         "estacoesComLeitura": 0,
-        "estacoesSemLeitura": 20,
-        "estacoesComErro": 20,
-        "estacoesEmIntegracao": 0,
         "atualizadoEm": null,
-        "estacoes": [],
-        "todasEstacoes": [
-          {
-            "id": "INMET-A053",
-            "codigo": "A053",
-            "nome": "ALMAS",
-            "municipio": "ALMAS",
-            "fonte": "INMET",
-            "latitude": -11.28416666,
-            "longitude": -47.21222222,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A054",
-            "codigo": "A054",
-            "nome": "ARAGUACU",
-            "municipio": "ARAGUACU",
-            "fonte": "INMET",
-            "latitude": -12.59222221,
-            "longitude": -49.5286111,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A021",
-            "codigo": "A021",
-            "nome": "ARAGUAINA",
-            "municipio": "ARAGUAINA",
-            "fonte": "INMET",
-            "latitude": -7.10388888,
-            "longitude": -48.20111111,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A044",
-            "codigo": "A044",
-            "nome": "ARAGUATINS",
-            "municipio": "ARAGUATINS",
-            "fonte": "INMET",
-            "latitude": -5.6436111,
-            "longitude": -48.11194444,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A043",
-            "codigo": "A043",
-            "nome": "CAMPOS LINDOS",
-            "municipio": "CAMPOS LINDOS",
-            "fonte": "INMET",
-            "latitude": -8.15472222,
-            "longitude": -46.63944444,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A049",
-            "codigo": "A049",
-            "nome": "COLINAS DO TOCANTINS",
-            "municipio": "COLINAS DO TOCANTINS",
-            "fonte": "INMET",
-            "latitude": -8.09277777,
-            "longitude": -48.4786111,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A038",
-            "codigo": "A038",
-            "nome": "DIANOPOLIS",
-            "municipio": "DIANOPOLIS",
-            "fonte": "INMET",
-            "latitude": -11.59444444,
-            "longitude": -46.84722221,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A039",
-            "codigo": "A039",
-            "nome": "FORMOSO DO ARAGUAIA",
-            "municipio": "FORMOSO DO ARAGUAIA",
-            "fonte": "INMET",
-            "latitude": -11.88749999,
-            "longitude": -49.60833333,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A019",
-            "codigo": "A019",
-            "nome": "GURUPI",
-            "municipio": "GURUPI",
-            "fonte": "INMET",
-            "latitude": -11.74499999,
-            "longitude": -49.05166666,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A055",
-            "codigo": "A055",
-            "nome": "LAGOA DA CONFUSAO",
-            "municipio": "LAGOA DA CONFUSAO",
-            "fonte": "INMET",
-            "latitude": -10.828286,
-            "longitude": -49.847882,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A041",
-            "codigo": "A041",
-            "nome": "MARIANOPOLIS DO TO",
-            "municipio": "MARIANOPOLIS DO TO",
-            "fonte": "INMET",
-            "latitude": -9.57638888,
-            "longitude": -49.72333332,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A040",
-            "codigo": "A040",
-            "nome": "MATEIROS",
-            "municipio": "MATEIROS",
-            "fonte": "INMET",
-            "latitude": -10.43444444,
-            "longitude": -45.92194443,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A009",
-            "codigo": "A009",
-            "nome": "PALMAS",
-            "municipio": "PALMAS",
-            "fonte": "INMET",
-            "latitude": -10.14777777,
-            "longitude": -48.31444444,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A010",
-            "codigo": "A010",
-            "nome": "PARANA",
-            "municipio": "PARANA",
-            "fonte": "INMET",
-            "latitude": -12.615,
-            "longitude": -47.87194443,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A020",
-            "codigo": "A020",
-            "nome": "PEDRO AFONSO",
-            "municipio": "PEDRO AFONSO",
-            "fonte": "INMET",
-            "latitude": -8.9686111,
-            "longitude": -48.17722221,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A018",
-            "codigo": "A018",
-            "nome": "PEIXE",
-            "municipio": "PEIXE",
-            "fonte": "INMET",
-            "latitude": -12.01527777,
-            "longitude": -48.54444444,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A051",
-            "codigo": "A051",
-            "nome": "PIUM",
-            "municipio": "PIUM",
-            "fonte": "INMET",
-            "latitude": -10.47694443,
-            "longitude": -49.62944443,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A050",
-            "codigo": "A050",
-            "nome": "RIO SONO",
-            "municipio": "RIO SONO",
-            "fonte": "INMET",
-            "latitude": -9.79333333,
-            "longitude": -47.13277777,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A048",
-            "codigo": "A048",
-            "nome": "SANTA FE DO ARAGUAIA",
-            "municipio": "SANTA FE DO ARAGUAIA",
-            "fonte": "INMET",
-            "latitude": -7.12416666,
-            "longitude": -48.78138888,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          },
-          {
-            "id": "INMET-A052",
-            "codigo": "A052",
-            "nome": "SANTA ROSA DO TOCANTINS",
-            "municipio": "SANTA ROSA DO TOCANTINS",
-            "fonte": "INMET",
-            "latitude": -11.42888888,
-            "longitude": -48.18499999,
-            "chuva24h": null,
-            "atualizadoEm": null,
-            "status": "sem_dado",
-            "statusLeitura": "sem_leitura",
-            "motivoIndisponibilidade": "Chave/token INMET recusado pela API.",
-            "observacao": "Chave/token INMET recusado pela API."
-          }
-        ]
+        "estacoes": []
       },
       "ANA": {
         "source": "ANA",
         "status": "error",
         "label": "Erro de consulta",
-        "observacao": "Falha ao consultar a fonte no workflow: The operation was aborted due to timeout",
+        "observacao": "Falha ao consultar a fonte no workflow: fetch failed",
         "estacoesCadastradas": 0,
         "estacoesConsultadas": 0,
         "estacoesComLeitura": 0,
@@ -2693,45 +2702,48 @@
       }
     },
     "erros": {
-      "ANA": "The operation was aborted due to timeout"
+      "INMET": "fetch failed",
+      "ANA": "fetch failed"
     }
   },
   "qualidade_fontes": {
     "focos_calor_inpe": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:21:21.682Z",
-      "ultimoSucesso": "2026-12-25T06:21:23.030Z"
+      "ultimaTentativa": "2026-12-25T14:51:56.248Z",
+      "ultimoSucesso": "2026-12-25T14:51:57.958Z"
     },
     "alertas_cemaden": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:21:23.030Z",
-      "ultimoSucesso": "2026-12-25T06:21:24.037Z"
+      "ultimaTentativa": "2026-12-25T14:51:57.958Z",
+      "ultimoSucesso": "2026-12-25T14:51:58.907Z"
     },
     "avisos_inmet": {
-      "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:21:24.037Z",
-      "ultimoSucesso": "2026-12-25T06:21:26.023Z"
+      "status": "erro",
+      "ultimaTentativa": "2026-12-25T14:51:58.907Z",
+      "ultimoSucesso": "2026-12-25T06:21:26.023Z",
+      "erro": "fetch failed"
     },
     "chuva_observada": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:21:26.023Z",
-      "ultimoSucesso": "2026-12-25T06:22:02.801Z"
+      "ultimaTentativa": "2026-12-25T14:52:20.939Z",
+      "ultimoSucesso": "2026-12-25T14:52:47.383Z"
     },
     "seca_iis3": {
-      "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:22:07Z",
-      "ultimoSucesso": "2026-12-25T06:22:17Z"
+      "status": "erro",
+      "ultimaTentativa": "2026-12-25T14:52:49Z",
+      "ultimoSucesso": "2026-12-25T06:22:17Z",
+      "erro": "Falha de conexão com a publicação CEMADEN"
     },
     "s2id": {
       "status": "erro",
-      "ultimaTentativa": "2026-12-25T06:22:02.801Z",
+      "ultimaTentativa": "2026-12-25T14:52:47.383Z",
       "ultimoSucesso": "2026-10-14T12:36:33.785Z",
       "erro": "Portal S2ID indisponível (HTTP 403)"
     },
     "area_queimada_mapbiomas": {
       "status": "ok",
-      "ultimaTentativa": "2026-12-25T06:22:05.860Z",
-      "ultimoSucesso": "2026-12-25T06:22:06.878Z"
+      "ultimaTentativa": "2026-12-25T14:52:48.550Z",
+      "ultimoSucesso": "2026-12-25T14:52:49.719Z"
     }
   }
 }
